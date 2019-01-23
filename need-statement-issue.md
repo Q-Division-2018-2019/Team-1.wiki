@@ -11,3 +11,6 @@
 |-|-|
 |1|a|
 |2|b|
+
+![](file:///C:/Users/Puneet/Desktop/si/community%20visit/IMG_20180907_152045.jpg)
+
