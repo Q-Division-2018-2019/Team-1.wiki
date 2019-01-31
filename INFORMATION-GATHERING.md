@@ -34,6 +34,55 @@ automated seed sowing machine(https://www.youtube.com/watch?v=S0BFd1jPQEc,https:
 ### ESTIMATED COST:
 4000-6000
 
+### SEED INFORMATION
+|NAME OF THE CROP|DIAMETER(in mm)|
+|----------------|------------|
+|wheet||
+|maize||
+|onion||
+|pea||
+|corn||
+|masoor dhal(thogari)||
+|green gram||
+|black gram||
+|bengal gram(kadale)||
+|cow peas(alsandi)||
+|hows gram(huruli)||
+|potato|10|
+
+### SEED SOWING DEPTH
+|NAME OF THE CROP|DEPTH(in cm)|
+|----------------|------------|
+|wheet||
+|maize||
+|onion||
+|pea||
+|corn||
+|masoor dhal(thogari)||
+|green gram||
+|black gram||
+|bengal gram(kadale)||
+|cow peas(alsandi)||
+|hows gram(huruli)||
+|potato|10|
+### AVG DISTANCE BETWEEN THE CROP
+|NAME OF THE CROP|DISTANCE(in cm)|
+|----------------|------------|
+|wheet||
+|maize||
+|onion||
+|pea||
+|corn||
+|masoor dhal(thogari)||
+|green gram||
+|black gram||
+|bengal gram(kadale)||
+|cow peas(alsandi)||
+|hows gram(huruli)||
+|potato|10|
+
+
+
 
 
 
