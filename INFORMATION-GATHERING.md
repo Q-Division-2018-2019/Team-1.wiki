@@ -1,5 +1,5 @@
 # NEED STATEMENT: SEED SOWING BOT
-## EXISTING SOLUTIONS:
+###   EXISTING SOLUTIONS:
 manual method 
 solar seed sowing machine(https://www.researchgate.net/publication/318988073_SOLAR_SEED_SOWING_MACHINE)
 Vacuum Based Seed Sowing Machine(http://www.ijarse.com/images/fullpdf/1523726686_427IJARSE.pdf)
@@ -11,4 +11,27 @@ automated seed sowing machine(https://www.youtube.com/watch?v=S0BFd1jPQEc,https:
 |2|wheels|for smooth movement|
 |3|chain\belt|helps in driving the pulley|
 |4|solar panel|helps in conversion of solar energy to electrical energy|
+|5|||
+|6|||
+|7|||
+
+### DIRECT SOLUTIONS:
+-
+-
+-
+-
+-
+-
+
+
+
+
+
+
+### ESTIMATED COST:
+4000-6000
+
+
+
+
 
