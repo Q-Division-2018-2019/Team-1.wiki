@@ -1,9 +1,9 @@
 # NEED STATEMENT: SEED SOWING BOT
 ###   EXISTING SOLUTIONS:
-manual method 
-solar seed sowing machine(https://www.researchgate.net/publication/318988073_SOLAR_SEED_SOWING_MACHINE)
-Vacuum Based Seed Sowing Machine(http://www.ijarse.com/images/fullpdf/1523726686_427IJARSE.pdf)
-automated seed sowing machine(https://www.youtube.com/watch?v=S0BFd1jPQEc,https://www.youtube.com/watch?v=zje7rHNDD7c)
+1. manual method 
+1. solar seed sowing machine(https://www.researchgate.net/publication/318988073_SOLAR_SEED_SOWING_MACHINE)
+1. Vacuum Based Seed Sowing Machine(http://www.ijarse.com/images/fullpdf/1523726686_427IJARSE.pdf)
+1. automated seed sowing machine(https://www.youtube.com/watch?v=S0BFd1jPQEc,https://www.youtube.com/watch?v=zje7rHNDD7c)
 
 |sl.no|components or parts used|mechanism or working principle|
 |-----|------------------------|------------------------------|
@@ -48,9 +48,10 @@ automated seed sowing machine(https://www.youtube.com/watch?v=S0BFd1jPQEc,https:
 |bengal gram(kadale)||
 |cow peas(alsandi)||
 |hows gram(huruli)||
-|potato|10|
+|potato||
+|cotton||
 
-### SEED SOWING DEPTH
+### SEED SOWINGDEPTH 
 |NAME OF THE CROP|DEPTH(in cm)|
 |----------------|------------|
 |wheet||
@@ -65,6 +66,9 @@ automated seed sowing machine(https://www.youtube.com/watch?v=S0BFd1jPQEc,https:
 |cow peas(alsandi)||
 |hows gram(huruli)||
 |potato|10|
+|cotton||
+
+
 ### AVG DISTANCE BETWEEN THE CROP
 |NAME OF THE CROP|DISTANCE(in cm)|
 |----------------|------------|
@@ -79,7 +83,28 @@ automated seed sowing machine(https://www.youtube.com/watch?v=S0BFd1jPQEc,https:
 |bengal gram(kadale)||
 |cow peas(alsandi)||
 |hows gram(huruli)||
-|potato|10|
+|potato||
+|cotton||
+
+
+
+
+
+|NAME OF THE CROP|DIAMETER(IN mm)|DEPTH(in cm)|DISTANCE|
+|----------------|---------------|------------|--------|
+|wheet||||
+|maize||||
+|onion||||
+|pea||||
+|corn||||
+|masoor dhal(thogari)||||
+|green gram||||
+|black gram||||
+|bengal gram(kadale)||||
+|cow peas(alsandi)||||
+|hows gram(huruli)||||
+|potato||10||
+|cotton||||
 
 
 
