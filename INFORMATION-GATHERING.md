@@ -90,21 +90,21 @@
 
 
 
-|NAME OF THE CROP|DIAMETER(IN mm)|DEPTH(in cm)|DISTANCE|
-|----------------|---------------|------------|--------|
-|wheet||||
-|maize||||
-|onion||||
-|pea||||
-|corn||||
-|masoor dhal(thogari)||||
-|green gram||||
-|black gram||||
-|bengal gram(kadale)||||
-|cow peas(alsandi)||||
-|hows gram(huruli)||||
-|potato||10||
-|cotton||||
+|NAME OF THE CROP|DIAMETER(IN mm)|DEPTH(in cm)|DISTANCE|SOIL TYPE|
+|----------------|---------------|------------|--------|---------|
+|wheet|||||
+|maize|||||
+|onion|||||
+|pea|||||
+|corn|||||
+|masoor dhal(thogari)|||||
+|green gram|||||
+|black gram|||||
+|bengal gram(kadale)|||||
+|cow peas(alsandi)|||||
+|hows gram(huruli)|||||
+|potato||10|||
+|cotton|||||
 
 
 
