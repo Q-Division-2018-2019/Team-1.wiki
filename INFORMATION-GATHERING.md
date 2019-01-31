@@ -11,9 +11,12 @@ automated seed sowing machine(https://www.youtube.com/watch?v=S0BFd1jPQEc,https:
 |2|wheels|for smooth movement|
 |3|chain\belt|helps in driving the pulley|
 |4|solar panel|helps in conversion of solar energy to electrical energy|
-|5|||
+|5|soil digging machine|helps in digging the soil|
 |6|||
 |7|||
+|8|||
+|9|||
+|10|||
 
 ### DIRECT SOLUTIONS:
 -
