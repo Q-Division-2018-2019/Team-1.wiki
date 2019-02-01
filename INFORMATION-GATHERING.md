@@ -12,7 +12,7 @@
 |3|chain\belt|helps in driving the pulley|
 |4|solar panel|helps in conversion of solar energy to electrical energy|
 |5|soil digging machine|helps in digging the soil|
-|6|||
+|6|soil leveling machine|helps in leveling the soil|
 |7|||
 |8|||
 |9|||
