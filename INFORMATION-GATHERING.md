@@ -17,6 +17,10 @@
 |8|||
 |9|||
 |10|||
+
+### EXISTING MODELS
+1.![](https://i.ytimg.com/vi/L0fIRlOt9bY/maxresdefault.jpg)
+2.![](https://store.engineersgarage.com/wp-content/uploads/2016/12/Agriculture-Robot-1.jpg)
 ### DIRECT SOLUTIONS:
 -
 -
