@@ -98,13 +98,13 @@
 
 |NAME OF THE CROP|DIAMETER(IN mm)|DEPTH(in cm)|DISTANCE|SOIL TYPE|
 |----------------|---------------|------------|--------|---------|
-|wheat|||||
+|wheat|2.5-2.8||||
 |maize||5|20-30||
-|onion|||||
+|onion|2.00-2.375||||
 |pea|||||
 |corn|||||
-|masoor dhal(thogari)|||||
-|green gram||2|10||
+|masoor dhal(thogari)|4-6||||
+|green gram|6.07-9.34|2|10||
 |black gram||2|10||
 |bengal gram(kadale)||10-12|30||
 |cow peas(alsandi)|||||
