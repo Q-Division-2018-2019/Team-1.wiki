@@ -118,8 +118,8 @@
 
 
 
-### AVG DISTANCE BETWEEN THE ridge line
-|NAME OF THE CROP|DISTANCE(in cm)|
+### AVG DISTANCE BETWEEN THE RIDGE LINE
+|NAME OF THE CROP|RIDGE LINE(in cm)|
 |----------------|------------|
 |wheat||
 |maize|30|
