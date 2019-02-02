@@ -114,6 +114,22 @@
 
 
 
+### AVG DISTANCE BETWEEN THE ridge line
+|NAME OF THE CROP|DISTANCE(in cm)|
+|----------------|------------|
+|wheet||
+|maize||
+|onion||
+|pea||
+|corn||
+|masoor dhal(thogari)||
+|green gram||
+|black gram|20.00|
+|bengal gram(kadale)||
+|cow peas(alsandi)||
+|hows gram(huruli)||
+|potato||
+|cotton||
 
 
 
