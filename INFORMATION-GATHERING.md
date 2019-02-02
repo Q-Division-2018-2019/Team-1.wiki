@@ -59,7 +59,7 @@
 ### SEED SOWINGDEPTH 
 |NAME OF THE CROP|DEPTH(in cm)|
 |----------------|------------|
-|wheet||
+|wheet|4-5|
 |maize||
 |onion||
 |pea||
@@ -98,7 +98,7 @@
 
 |NAME OF THE CROP|DIAMETER(IN mm)|DEPTH(in cm)|DISTANCE|SOIL TYPE|
 |----------------|---------------|------------|--------|---------|
-|wheat|2.5-2.8||||
+|wheat|2.5-2.8|4-5|||
 |maize||5|20-30||
 |onion|2.00-2.375||||
 |pea|||||
