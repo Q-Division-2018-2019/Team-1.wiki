@@ -106,7 +106,7 @@
 |masoor dhal(thogari)|||||
 |green gram||2|10||
 |black gram||2|10||
-|bengal gram(kadale)|||||
+|bengal gram(kadale)||10-12|30||
 |cow peas(alsandi)|||||
 |hows gram(huruli)|||||
 |potato||10|||
@@ -129,7 +129,7 @@
 |masoor dhal(thogari)||
 |green gram|30.0|
 |black gram|30.00|
-|bengal gram(kadale)||
+|bengal gram(kadale)|45|
 |cow peas(alsandi)||
 |hows gram(huruli)||
 |potato||
