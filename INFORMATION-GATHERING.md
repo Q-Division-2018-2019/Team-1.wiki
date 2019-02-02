@@ -99,19 +99,20 @@
 |NAME OF THE CROP|DIAMETER(IN mm)|DEPTH(in cm)|DISTANCE|SOIL TYPE|
 |----------------|---------------|------------|--------|---------|
 |wheat|||||
-|maize|||||
+|maize||5|20-30||
 |onion|||||
 |pea|||||
 |corn|||||
 |masoor dhal(thogari)|||||
 |green gram||2|10||
-|black gram|||||
+|black gram||2|10||
 |bengal gram(kadale)|||||
 |cow peas(alsandi)|||||
 |hows gram(huruli)|||||
 |potato||10|||
 |cotton|||||
 |ground nut||4|10||
+|beans|||||
 
 
 
@@ -120,20 +121,20 @@
 ### AVG DISTANCE BETWEEN THE ridge line
 |NAME OF THE CROP|DISTANCE(in cm)|
 |----------------|------------|
-|wheet||
-|maize||
+|wheat||
+|maize|30|
 |onion||
 |pea||
 |corn||
 |masoor dhal(thogari)||
-|green gram|30|
-|black gram|20.00|
+|green gram|30.0|
+|black gram|30.00|
 |bengal gram(kadale)||
 |cow peas(alsandi)||
 |hows gram(huruli)||
 |potato||
 |cotton||
 |ground nut|30|
-
+|beans|60|
 
 
