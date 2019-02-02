@@ -40,13 +40,13 @@
 ### SEED INFORMATION
 |NAME OF THE CROP|DIAMETER(in mm)|
 |----------------|------------|
-|wheet||
+|wheet|2.5-2.8|
 |maize||
-|onion||
-|pea||
+|onion|2.00-2.375|
+|pea|4.5-5.5|
 |corn||
-|masoor dhal(thogari)||
-|green gram||
+|masoor dhal(thogari)|4-6|
+|green gram|6.07-9.34|
 |black gram||
 |bengal gram(kadale)||
 |cow peas(alsandi)||
