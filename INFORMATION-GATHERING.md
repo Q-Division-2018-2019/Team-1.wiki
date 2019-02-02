@@ -12,7 +12,7 @@
 |3|chain\belt|helps in driving the pulley|
 |4|soil digging machine|helps in digging the soil|
 |5|soil leveling machine|helps in leveling the soil|
-|6|||
+|6|different compartments|to store seeds|
 |7|||
 |8|||
 |9|||
@@ -22,6 +22,7 @@
 1.![](https://i.ytimg.com/vi/L0fIRlOt9bY/maxresdefault.jpg)
 2.![](https://store.engineersgarage.com/wp-content/uploads/2016/12/Agriculture-Robot-1.jpg)
 3.![](https://nevonprojects.com/wp-content/uploads/2017/11/seed-sowing-robot-project2.jpg)
+4.![](https://i.ytimg.com/vi/rI8dLB3Z3bc/maxresdefault.jpg)
 ### DIRECT SOLUTIONS:
 -
 -
