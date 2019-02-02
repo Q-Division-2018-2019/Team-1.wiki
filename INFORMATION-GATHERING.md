@@ -112,7 +112,7 @@
 |potato||10|||
 |cotton|||||
 |ground nut||4|10||
-|beans|||||
+|beans||5|30||
 
 
 
