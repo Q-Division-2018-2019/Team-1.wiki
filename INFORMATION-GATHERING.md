@@ -90,6 +90,7 @@
 |hows gram(huruli)||
 |potato||
 |cotton||
+|ground nut| 
 
 
 
@@ -97,19 +98,21 @@
 
 |NAME OF THE CROP|DIAMETER(IN mm)|DEPTH(in cm)|DISTANCE|SOIL TYPE|
 |----------------|---------------|------------|--------|---------|
-|wheet|||||
+|wheat|||||
 |maize|||||
 |onion|||||
 |pea|||||
 |corn|||||
 |masoor dhal(thogari)|||||
-|green gram|||||
+|green gram||2|10||
 |black gram|||||
 |bengal gram(kadale)|||||
 |cow peas(alsandi)|||||
 |hows gram(huruli)|||||
 |potato||10|||
 |cotton|||||
+|ground nut||4|10||
+
 
 
 
@@ -123,14 +126,14 @@
 |pea||
 |corn||
 |masoor dhal(thogari)||
-|green gram||
+|green gram|30|
 |black gram|20.00|
 |bengal gram(kadale)||
 |cow peas(alsandi)||
 |hows gram(huruli)||
 |potato||
 |cotton||
-
+|ground nut|30|
 
 
 
