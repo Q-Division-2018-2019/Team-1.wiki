@@ -177,8 +177,8 @@ The power for pump is regulated by a toggle switch.
 
 ## SEED INFORMATION:
 
-|NAME OF THE CROP|DIAMETER(IN mm)|DEPTH(in cm)|DISTANCE|DISTANCE BETWEEN THE 2 RIDGES|SOIL TYPE|
-|----------------|---------------|------------|--------|-----------------------------|---------|
+|NAME OF THE CROP|DIAMETER(IN mm)|DEPTH(in cm)|DISTANCE BTW TWO SEEDS|DISTANCE BETWEEN THE 2 RIDGES|SOIL TYPE|
+|----------------|---------------|------------|----------------------|-----------------------------|---------|
 |wheat|2.5-2.8|4-5||||
 |maize||5|20-30|30||
 |onion|2.00-2.375|4-5|2.5-5.0|||
