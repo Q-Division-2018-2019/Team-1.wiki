@@ -22,3 +22,5 @@ In other words, you don't have to reinvent the wheel to ensure equipment perform
 |2|Relay switch(electrical)|electromagnetic attraction|https://youtu.be/1_YfuH_AcxQ|
 |3|rack and pinion(mechanical)|rotatory motion to linear motion|https://youtu.be/nSdjaM1dkKk?list=PL2700B9895472E74E|
 |4|toggle switch|power for pump regulation|https://youtu.be/uNIPx_bJ8VY|
+|5|micro controller|A Microcontroller is a IC chip that executes programs for controlling other devices or machines|https://youtu.be/oGrLSZX2za4|
+|6|chain drive|transmits mechanical power|https://youtu.be/7qlxoASTTBw|
