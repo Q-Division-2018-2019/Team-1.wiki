@@ -1,4 +1,6 @@
 
+### 1
+
 ![](https://nevonprojects.com/wp-content/uploads/2017/11/seed-sowing-robot-sm.jpg)
 
 ![](https://nevonprojects.com/wp-content/uploads/2017/04/seed-sowing-robot-blck-sm.jpg)
@@ -15,8 +17,16 @@ There we use a shaft with gear like bucket teeth to pick up limited quantity of 
 
 https://youtu.be/zje7rHNDD7c
 
+### 2
+![](https://i.ytimg.com/vi/FkAVpX8Abas/maxresdefault.jpg)
 
-
+### components used
+1.Dc Motors
+2.Hoppers
+3.Battery
+4.seed distributor
+5.Sliding plate
+6.Bearings
 
 
 ![](https://www.tankonyvtar.hu/hu/tartalom/tamop412A/2011_0009_Harsanyi_Endre-Technical_Knowledge/images/05-06.png)
