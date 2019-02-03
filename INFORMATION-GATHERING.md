@@ -192,8 +192,8 @@ The power for pump is regulated by a toggle switch.
 |hows gram(huruli)|6.35-15.2|3|28|38|Black&Red|
 |potato|40-144|10|25-38|35|Black|
 |cotton|4.5-8.4|10-12|45|28|Black|
-|ground nut||4|10|30|Black&Red|
-|beans||5|30|60|Red|
+|ground nut|5-13|4|10|30|Black&Red|
+|beans|6.5-8|5|30|60|Red|
 
 
 
