@@ -15,8 +15,18 @@
 |8|how many people should be able to control the machine |only one|Identify constraints|
 |9|how much should be the cost ?|2-3 thousand|Identify constraints|
 |10|what should be weight of the bot|around 70kg|Identify constraints|
+|11|how much seed be stored at seed storing compartment| atleast 1 kg|Identify constraints|
+|12|should it give signal when seed get empty?|yes|Establish functions|
 
 Following was the information obtained through basic research and customer interaction
+
 |Observation and from Lit.Survey|Requirements|
 |-------------------------------|------------|
-|Based on the client’s need machine should dig soil according to respective sowing depth|
+|Based on the client’s need machine should dig soil according to respective sowing depth|machine should have part which dig a soil and sow the seed|
+|Based on the client’s need bot should work on battery  |battery backup should be about at least 3 hours|
+|Based on the client’s need bot should be able to sow mare than one seed at a time|bot should have different compartments to store the different seed|
+|Based on the client’s need it give signal when seed get empty|use of sensors in storing compartment|
+|Based on the client’s need it should water if there is less water in soil|bot should have separate compartment for water storage and water sprinkler should be attached| 
+
+## list of design objectives
+less weight
