@@ -20,3 +20,4 @@ In other words, you don't have to reinvent the wheel to ensure equipment perform
 |-------|-----------------------------------|-----------------------------|-------------------------------------------|
 |1|DC motor(electrical)|Fleming’s left hand rule|https://youtu.be/vcfNy8qlAxM|
 |2|Relay switch(electrical)|electromagnetic attraction|https://youtu.be/1_YfuH_AcxQ|
+|3|rack and pinion|rotatory motion to linear motion|https://youtu.be/nSdjaM1dkKk?list=PL2700B9895472E74E|
