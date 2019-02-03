@@ -19,3 +19,4 @@ In other words, you don't have to reinvent the wheel to ensure equipment perform
 |Sl no|components(electrical or mechanical) |mechanism/working principles|link|
 |-------|-----------------------------------|-----------------------------|-------------------------------------------|
 |1|DC motor(electrical)|Fleming’s left hand rule|https://youtu.be/vcfNy8qlAxM|
+|2|Relay switch(electrical)|electromagnetic attraction|https://youtu.be/1_YfuH_AcxQ|
