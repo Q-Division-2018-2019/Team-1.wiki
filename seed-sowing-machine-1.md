@@ -109,11 +109,27 @@ The power for pump is regulated by a toggle switch.
 
 2.Transplanting
 
+
+![](https://i1.wp.com/www.agrilearner.com/wp-content/uploads/2018/08/planting-mechanical-transplanting.jpg?w=640)
+
+It is the raising of seedlings on nursery beds and transplanting of seedlings in the laid out field. For this, seedlings are allowed to grow on nursery beds for about 3-5 weeks. Beds are watered one day before the transplanting of nursery to prevent jerk to the roots. The field is irrigated before actual transplanting to get the seedlings established early & quickly which reduce the mortality. Besides the advantages & disadvantages of dibbling method, initial cost of cultivation of crop can be saved but requires due care in the nursery. This method is followed in crops like paddy, fruit, vegetable, crops, tobacco, etc.
+
+
 3.Broad casting:
+
+![](https://i0.wp.com/www.agrilearner.com/wp-content/uploads/2018/08/istock-463518829-960x526-1.jpg?resize=768%2C421)
+
+
+It is the scattering of seeds by hand all over the prepared field followed by covering with wooden plank or harrow for contact of seed with soil. Crops like wheat, paddy, Sesamum, methi, coriander, etc. are sown by this method.
 
 4.Dibbling
 
-5.Planting
+![](https://i1.wp.com/www.agrilearner.com/wp-content/uploads/2018/08/sowing-seed-678x381.jpg?resize=678%2C381)
+
+It is the placing or dibbling of seeds at cross marks (+) made in the field with the help of maker as per the requirement of the crop in both the directions. It is done manually by dibbler
+
+
+
 
 
 
