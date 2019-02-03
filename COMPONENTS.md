@@ -8,3 +8,9 @@ A machine that converts dc power into mechanical energy is known as dc motor. It
 ## Soil digging machine
 Trowels. Basically a miniature shovel, a trowel is a hand-sized tool that's perfect for smaller digging tasks. You can use it to make short seed furrows, dig holes for small plants, remove weeds with shallow roots or plant bulbs
 ![](https://i.ytimg.com/vi/lOHm8aN5PdM/maxresdefault.jpg)
+
+## wheels
+![](https://a.pololu-files.com/picture/0J2590.1200.jpg?13e4c581f3d56a002a0e7883a735a2bc)
+As modern agriculture equipment continues to increase in size and weight, wheel design becomes increasingly important. It's the reason we work side-by-side with original equipment manufacturers (OEMs) to develop innovative solutions for a variety of agriculture equipment, including tractors, combines, grain carts, and sprayers.
+
+In other words, you don't have to reinvent the wheel to ensure equipment performance. Since wheels need to last the life of the equipment, we incorporate features that promote a long service life. This includes powder-coated components, high quality welds and durable steel. We can also provide a complete solution for wheel assemblies, because we are the only manufacturer of both wheels and tires.
