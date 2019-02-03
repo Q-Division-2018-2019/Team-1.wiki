@@ -14,3 +14,8 @@ Trowels. Basically a miniature shovel, a trowel is a hand-sized tool that's perf
 As modern agriculture equipment continues to increase in size and weight, wheel design becomes increasingly important. It's the reason we work side-by-side with original equipment manufacturers (OEMs) to develop innovative solutions for a variety of agriculture equipment, including tractors, combines, grain carts, and sprayers.
 
 In other words, you don't have to reinvent the wheel to ensure equipment performance. Since wheels need to last the life of the equipment, we incorporate features that promote a long service life. This includes powder-coated components, high quality welds and durable steel. We can also provide a complete solution for wheel assemblies, because we are the only manufacturer of both wheels and tires.
+
+
+|Sl no|components(electrical or mechanical) |mechanism/working principles|link|
+|-------|-----------------------------------|-----------------------------|-------------------------------------------|
+|1|DC motor(electrical)|Fleming’s left hand rule|https://youtu.be/vcfNy8qlAxM|
