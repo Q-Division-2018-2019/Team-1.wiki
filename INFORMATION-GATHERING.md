@@ -179,21 +179,21 @@ The power for pump is regulated by a toggle switch.
 
 |NAME OF THE CROP|DIAMETER(IN mm)|DEPTH(in cm)|DISTANCE BTW TWO SEEDS|DISTANCE BETWEEN THE 2 RIDGES|SOIL TYPE|
 |----------------|---------------|------------|----------------------|-----------------------------|---------|
-|wheat|2.5-2.8|4-5|22.5-30|||
-|maize||5|20-30|30||
-|onion|2.00-2.375|4-5|2.5-5.0|||
-|pea|11-15|30|2.4-4.8|32||
-|corn|6.4-8.0|4.8|46|||
-|masoor dhal(thogari)|4-6|10-12||||
-|green gram|6.07-9.34|2|10|30||
-|black gram|3.54-5.20|2|10|30||
-|bengal gram(kadale)|5-10|10-12|30|45||
-|cow peas(alsandi)|5.90-6.91|4-6|20|||
-|hows gram(huruli)|6.35-15.2|3|28|||
-|potato|40-144|10|25-38|||
-|cotton|4.5-8.4|10-12|45|||
-|ground nut||4|10|30||
-|beans||5|30|60||
+|wheat|2.5-2.8|4-5|22.5-30|60|Black|
+|maize||5|20-30|30|Black|
+|onion|2.00-2.375|4-5|2.5-5.0|38|Black|
+|pea|11-15|30|2.4-4.8|32|Black|
+|corn|6.4-8.0|4.8|46|40|Black|
+|masoor dhal(thogari)|4-6|10-12|16-20|18|Black&Red|
+|green gram|6.07-9.34|2|10|30|Black&Red|
+|black gram|3.54-5.20|2|10|30|Black&Red|
+|bengal gram(kadale)|5-10|10-12|30|45|Black&Red|
+|cow peas(alsandi)|5.90-6.91|4-6|20|25|Black&Red|
+|hows gram(huruli)|6.35-15.2|3|28|38|Black&Red|
+|potato|40-144|10|25-38|35|Black|
+|cotton|4.5-8.4|10-12|45|28|Black|
+|ground nut||4|10|30|Black&Red|
+|beans||5|30|60|Red|
 
 
 
