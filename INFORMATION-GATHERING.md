@@ -65,8 +65,6 @@ F1,F2,F3,F4,F5 are different components of machine
 
 ### 1
 
-![](https://nevonprojects.com/wp-content/uploads/2017/11/seed-sowing-robot-sm.jpg)
-
 ![](https://nevonprojects.com/wp-content/uploads/2017/04/seed-sowing-robot-blck-sm.jpg)
 
 Parts-Motor,Shaft,Bearings,Container,Funnel,Wheels,Chain Sprockets, Mounts Supporting Frame,Joints & Fixtures,Screws.
@@ -83,6 +81,16 @@ https://youtu.be/zje7rHNDD7c
 
 ### 2
 ![](https://i.ytimg.com/vi/FkAVpX8Abas/maxresdefault.jpg)
+
+
+|Sl no|components(electrical or mechanical) |mechanism/working principles|link|
+|-------|-----------------------------------|-----------------------------|-------------------------------------------|
+|1|DC motor(electrical)|Fleming’s left hand rule|https://youtu.be/vcfNy8qlAxM|
+|2|Relay switch(electrical)|electromagnetic attraction|https://youtu.be/1_YfuH_AcxQ|
+|3|rack and pinion(mechanical)|rotatory motion to linear motion|https://youtu.be/nSdjaM1dkKk?list=PL2700B9895472E74E|
+|4|toggle switch|power for pump regulation|https://youtu.be/uNIPx_bJ8VY|
+|5|micro controller|A Microcontroller is a IC chip that executes programs for controlling other devices or machines|https://youtu.be/oGrLSZX2za4|
+|6|chain drive|transmits mechanical power|https://youtu.be/7qlxoASTTBw|
 
 
 ### DIRECT SOLUTIONS:
