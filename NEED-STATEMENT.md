@@ -9,5 +9,7 @@
 |2|How much should be weight of the machine?|less|Identify client’s objective|
 |3|What power source it should use?|battery|Identify client’s objective|
 |4|how much time it should use for sowing|less time|Identify client’s objective|
-|5|on what kind of soil u want to use the bot||Identify client’s objective|
-|6|
+|5|on what kind of soil u want to use the bot|black soil|Identify constraints|
+|6|What should be the size of the machine?|1*2*1(l*b*h)|Identify constraints|
+|7|do u want multi seed option|yes|Identify client’s objective|
+|8|
