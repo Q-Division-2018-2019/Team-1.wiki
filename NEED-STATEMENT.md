@@ -29,4 +29,15 @@ Following was the information obtained through basic research and customer inter
 |Based on the client’s need it should water if there is less water in soil|bot should have separate compartment for water storage and water sprinkler should be attached| 
 
 ## list of design objectives
-less weight
+* less weight
+* work on battery
+* less time for sowing
+* multi seed sowing option
+
+|objective|less weight|work on battery|less time for sowing|multi seed sowing option|score|
+|---------|-----------|---------------|--------------------|------------------------|-----|
+| less weight|****|||||
+|work on battery||****||||
+|less time for sowing|||****|||
+|multi seed sowing option||||****||
+
