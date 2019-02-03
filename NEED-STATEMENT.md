@@ -1,0 +1,13 @@
+1. Need Statement : “Seed Sowing Bot”
+1. Designers: Puneet Chikkaraddi, Somshekhar Swami , Sachin Pattar, Sharanabasava Pattanashetty
+1. Clients: 
+1. Users: Farmers
+
+|sl. no|                 QUESTIONS                |          ANSWERS       |This question helps the designer to|
+|------|------------------------------------------|------------------------|-----------------------------------|
+|1|what kind of features do u want|machine should dig soil according to respective sowing depth and water if moisture is less in soil|Establish functions| 
+|2|How much should be weight of the machine?|less|Identify client’s objective|
+|3|What power source it should use?|battery|Identify client’s objective|
+|4|how much time it should use for sowing|less time|Identify client’s objective|
+|5|on what kind of soil u want to use the bot||Identify client’s objective|
+|6|
