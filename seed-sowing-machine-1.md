@@ -102,7 +102,9 @@ The power for pump is regulated by a toggle switch.
 ## Existing solutions to the problem
 
 1.Putting seeds behind the plough.
-  
+
+  ![](https://tse4.mm.bing.net/th?id=OIP.YzrkL4-4gK154CR7vYSLSgHaFj&pid=15.1&P=0&w=206&h=155)
+
  A large farming implement with one or more blade fixed in a farame,drawn over soil  
 
 2.Transplanting
