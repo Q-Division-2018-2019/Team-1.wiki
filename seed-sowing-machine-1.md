@@ -1,3 +1,11 @@
+## Basic working principle of machine 
+
+
+![](http://www.scielo.br/img/fbpe/cr/v32n6/12741f4.gif)
+
+
+F1,F2,F3,F4,F5 are different components of machine 
+
 
 ### 1
 
@@ -90,7 +98,7 @@ The water flows to the sprayer through pipe.
 The power for pump is regulated by a toggle switch.
 
 
-![](https://www.tankonyvtar.hu/hu/tartalom/tamop412A/2011_0009_Harsanyi_Endre-Technical_Knowledge/images/05-06.png)
 
-![](http://www.scielo.br/img/fbpe/cr/v32n6/12741f4.gif)
+
+
 
