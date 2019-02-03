@@ -92,6 +92,68 @@ https://youtu.be/zje7rHNDD7c
 |5|micro controller|A Microcontroller is a IC chip that executes programs for controlling other devices or machines|https://youtu.be/oGrLSZX2za4|
 |6|chain drive|transmits mechanical power|https://youtu.be/7qlxoASTTBw|
 
+## operations
+### steering operation
+
+![](https://projectabstracts.com/wp-content/uploads/2017/08/p-16943-multi-purpose-agricultural1.png)
+
+Rack and pinion Mechanism (rotatory motion to linear motion) for steering operation.
+
+The pinion is coupled with the DC Motor.
+
+The power for motor is regulated by Relay switch
+
+### cultivation operation
+
+![](https://projectabstracts.com/wp-content/uploads/2017/08/p-16943-multi-purpose-agricultural21.png)
+
+
+A DC Motor coupled with the screw rod is used.
+
+The power for motor is regulated by relay switch.
+
+The screw rod rotates and the nut welded to the cultivator slides between the screws of the screw rod.
+
+### Seed Sowing Operation
+
+![](https://projectabstracts.com/wp-content/uploads/2017/08/p-16943-multi-purpose-agricultural3.png)
+
+A sheet metal hopper box is used for Seed storage.
+
+We have provided 3 holes to the main wheel shaft, where the Storage box is placed above it.
+
+The main wheels are powered by DC motor which is regulated by a Relay switch and is controlled by a remote controller.
+
+As the motor is switched on, the wheels tend to rotate and rotation of shaft makes the seeds fall on the cultivated filed.
+
+### Mud Closing and Leveling Operation
+
+
+![](https://projectabstracts.com/wp-content/uploads/2017/08/p-16943-multi-purpose-agricultural4.png)
+
+
+A Sheet metal Plate is used as mud closer and leveler.
+
+The sliding mechanism is used for leveler up & down movement.
+
+The Leveler is powered by a DC motor which is regulated by Relay switch and controlled by a remote controller.
+
+As the leveling plate moves downward to the ground level, the mud is closed in the sowed soil.
+
+
+### Water Spraying Operation
+
+![](https://projectabstracts.com/wp-content/uploads/2017/08/p-16943-multi-purpose-agricultural5.png)
+
+A water container is used for water storage.
+
+A water pump is used for pumping water to the water sprayer.
+
+The water flows to the sprayer through pipe.
+
+The power for pump is regulated by a toggle switch.
+
+
 
 ### DIRECT SOLUTIONS:
 -
@@ -109,102 +171,31 @@ https://youtu.be/zje7rHNDD7c
 ### ESTIMATED COST:
 4000-6000
 
-### SEED INFORMATION
-|NAME OF THE CROP|DIAMETER(in mm)|
-|----------------|------------|
-|wheet|2.5-2.8|
-|maize||
-|onion|2.00-2.375|
-|pea|4.5-5.5|
-|corn||
-|masoor dhal(thogari)|4-6|
-|green gram|6.07-9.34|
-|black gram||
-|bengal gram(kadale)||
-|cow peas(alsandi)||
-|hows gram(huruli)||
-|potato||
-|cotton||
-
-### SEED SOWINGDEPTH 
-|NAME OF THE CROP|DEPTH(in cm)|
-|----------------|------------|
-|wheet|4-5|
-|maize||
-|onion|4-5|
-|pea||
-|corn||
-|masoor dhal(thogari)||
-|green gram||
-|black gram||
-|bengal gram(kadale)|2.00|
-|cow peas(alsandi)||
-|hows gram(huruli)||
-|potato|10|
-|cotton||
-
-
-### AVG DISTANCE BETWEEN THE CROP
-|NAME OF THE CROP|DISTANCE(in cm)|
-|----------------|------------|
-|wheet||
-|maize||
-|onion||
-|pea||
-|corn||
-|masoor dhal(thogari)||
-|green gram||
-|black gram|10.00|
-|bengal gram(kadale)||
-|cow peas(alsandi)||
-|hows gram(huruli)||
-|potato||
-|cotton||
-|ground nut| 
 
 
 
 
+## SEED INFORMATION:
 
-|NAME OF THE CROP|DIAMETER(IN mm)|DEPTH(in cm)|DISTANCE|SOIL TYPE|
-|----------------|---------------|------------|--------|---------|
-|wheat|2.5-2.8|4-5|||
-|maize||5|20-30||
-|onion|2.00-2.375|4-5|2.5-5.0||
-|pea|||||
-|corn|||||
-|masoor dhal(thogari)|4-6||||
-|green gram|6.07-9.34|2|10||
-|black gram||2|10||
-|bengal gram(kadale)||10-12|30||
-|cow peas(alsandi)|||||
-|hows gram(huruli)|||||
-|potato||10|||
-|cotton|||||
-|ground nut||4|10||
-|beans||5|30||
-
-
-
+|NAME OF THE CROP|DIAMETER(IN mm)|DEPTH(in cm)|DISTANCE|DISTANCE BETWEEN THE 2 RIDGES|SOIL TYPE|
+|----------------|---------------|------------|--------|-----------------------------|---------|
+|wheat|2.5-2.8|4-5||||
+|maize||5|20-30|30||
+|onion|2.00-2.375|4-5|2.5-5.0|||
+|pea||||||
+|corn||||||
+|masoor dhal(thogari)|4-6|||||
+|green gram|6.07-9.34|2|10|30||
+|black gram||2|10|30||
+|bengal gram(kadale)||10-12|30|45||
+|cow peas(alsandi)||||||
+|hows gram(huruli)||||||
+|potato||10||||
+|cotton||||||
+|ground nut||4|10|30||
+|beans||5|30|60||
 
 
-### AVG DISTANCE BETWEEN THE RIDGE LINE
-|NAME OF THE CROP|RIDGE LINE(in cm)|
-|----------------|------------|
-|wheat||
-|maize|30|
-|onion||
-|pea||
-|corn||
-|masoor dhal(thogari)||
-|green gram|30.0|
-|black gram|30.00|
-|bengal gram(kadale)|45|
-|cow peas(alsandi)||
-|hows gram(huruli)||
-|potato||
-|cotton||
-|ground nut|30|
-|beans|60|
+
 
 
