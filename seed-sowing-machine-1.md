@@ -99,6 +99,20 @@ The power for pump is regulated by a toggle switch.
 
 
 
+## Existing solutions to the problem
+
+1.Putting seeds behind the plough.
+  
+ A large farming implement with one or more blade fixed in a farame,drawn over soil  
+
+2.Transplanting
+
+3.Broad casting:
+
+4.Dibbling
+
+5.Planting
+
 
 
 
