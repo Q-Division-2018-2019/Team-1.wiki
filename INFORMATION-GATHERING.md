@@ -169,7 +169,7 @@ The power for pump is regulated by a toggle switch.
 
 
 ### ESTIMATED COST:
-4000-6000
+Rs.4000-Rs.6000
 
 
 
