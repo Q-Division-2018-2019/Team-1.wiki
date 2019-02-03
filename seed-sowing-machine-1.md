@@ -28,6 +28,15 @@ https://youtu.be/zje7rHNDD7c
 5.Sliding plate
 6.Bearings
 
+## operations
+### steering operation
+
+![](https://projectabstracts.com/wp-content/uploads/2017/08/p-16943-multi-purpose-agricultural1.png)
+
+Rack and pinion Mechanism (rotatory motion to linear motion) for steering operation.
+The pinion is coupled with the DC Motor.
+The power for motor is regulated by Relay switch
+### cultivation operation
 
 ![](https://www.tankonyvtar.hu/hu/tartalom/tamop412A/2011_0009_Harsanyi_Endre-Technical_Knowledge/images/05-06.png)
 
