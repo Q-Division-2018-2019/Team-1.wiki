@@ -40,7 +40,7 @@ helps farmers to sow the seeds with less effort and also with less time.
 It is the raising of seedlings on nursery beds and transplanting of seedlings in the laid out field. For this, seedlings are allowed to grow on nursery beds for about 3-5 weeks. Beds are watered one day before the transplanting of nursery to prevent jerk to the roots. The field is irrigated before actual transplanting to get the seedlings established early & quickly which reduce the mortality. Besides the advantages & disadvantages of dibbling method, initial cost of cultivation of crop can be saved but requires due care in the nursery. This method is followed in crops like paddy, fruit, vegetable, crops, tobacco, etc.
 
 
-### Broad casting:
+### Broad Casting:
 
 ![](https://i0.wp.com/www.agrilearner.com/wp-content/uploads/2018/08/istock-463518829-960x526-1.jpg?resize=768%2C421)
 
@@ -179,19 +179,19 @@ The power for pump is regulated by a toggle switch.
 
 |NAME OF THE CROP|DIAMETER(IN mm)|DEPTH(in cm)|DISTANCE BTW TWO SEEDS|DISTANCE BETWEEN THE 2 RIDGES|SOIL TYPE|
 |----------------|---------------|------------|----------------------|-----------------------------|---------|
-|wheat|2.5-2.8|4-5||||
+|wheat|2.5-2.8|4-5|22.5-30|||
 |maize||5|20-30|30||
 |onion|2.00-2.375|4-5|2.5-5.0|||
-|pea||||||
-|corn||||||
-|masoor dhal(thogari)|4-6|||||
+|pea|11-15|30|2.4-4.8|32||
+|corn|6.4-8.0|4.8|46|||
+|masoor dhal(thogari)|4-6|10-12||||
 |green gram|6.07-9.34|2|10|30||
-|black gram||2|10|30||
-|bengal gram(kadale)||10-12|30|45||
-|cow peas(alsandi)||||||
-|hows gram(huruli)||||||
-|potato||10||||
-|cotton||||||
+|black gram|3.54-5.20|2|10|30||
+|bengal gram(kadale)|5-10|10-12|30|45||
+|cow peas(alsandi)|5.90-6.91|4-6|20|||
+|hows gram(huruli)|6.35-15.2|3|28|||
+|potato|40-144|10|25-38|||
+|cotton|4.5-8.4|10-12|45|||
 |ground nut||4|10|30||
 |beans||5|30|60||
 
