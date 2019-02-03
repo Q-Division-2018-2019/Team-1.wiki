@@ -8,6 +8,10 @@ helps farmers to sow the seeds with less effort and also with less time.
 ### INFORMATION SOURCES:
 solar seed sowing machine(https://www.researchgate.net/publication/318988073_SOLAR_SEED_SOWING_MACHINE): 
 In this machine solar panel is used  to capture  solar  energy and  then it  is converted into electrical energy , which then gives the necessary power to  DC motor. This power is then transmitted to the DC motor to drive the wheels. And to further reduction of labor dependency,  IR  sensors  are  used  to  maneuver  robot  in  the  field.  Here  4  sensors are used to define the territory and robot senses the track length and pitch for  movement  from line to line. Seed sowing and  digging robot will move on different ground contours and performs digging, sow the seed and water the ground after closing.
+Vacuum Based Seed Sowing Machine(http://www.ijarse.com/images/fullpdf/1523726686_427IJARSE.pdf):
+in this model Vacuum Based Seed
+sowing mechanism is used,  which is most effective and time saving. 
+automated seed sowing machine(https://www.youtube.com/watch?v=S0BFd1jPQEc,https://www.youtube.com/watch?v=zje7rHNDD7c)
 
 
 
