@@ -34,9 +34,61 @@ https://youtu.be/zje7rHNDD7c
 ![](https://projectabstracts.com/wp-content/uploads/2017/08/p-16943-multi-purpose-agricultural1.png)
 
 Rack and pinion Mechanism (rotatory motion to linear motion) for steering operation.
+
 The pinion is coupled with the DC Motor.
+
 The power for motor is regulated by Relay switch
+
 ### cultivation operation
+
+![](https://projectabstracts.com/wp-content/uploads/2017/08/p-16943-multi-purpose-agricultural21.png)
+
+
+A DC Motor coupled with the screw rod is used.
+
+The power for motor is regulated by relay switch.
+
+The screw rod rotates and the nut welded to the cultivator slides between the screws of the screw rod.
+
+### Seed Sowing Operation
+
+![](https://projectabstracts.com/wp-content/uploads/2017/08/p-16943-multi-purpose-agricultural3.png)
+
+A sheet metal hopper box is used for Seed storage.
+
+We have provided 3 holes to the main wheel shaft, where the Storage box is placed above it.
+
+The main wheels are powered by DC motor which is regulated by a Relay switch and is controlled by a remote controller.
+
+As the motor is switched on, the wheels tend to rotate and rotation of shaft makes the seeds fall on the cultivated filed.
+
+### Mud Closing and Leveling Operation
+
+
+![](https://projectabstracts.com/wp-content/uploads/2017/08/p-16943-multi-purpose-agricultural4.png)
+
+
+A Sheet metal Plate is used as mud closer and leveler.
+
+The sliding mechanism is used for leveler up & down movement.
+
+The Leveler is powered by a DC motor which is regulated by Relay switch and controlled by a remote controller.
+
+As the leveling plate moves downward to the ground level, the mud is closed in the sowed soil.
+
+
+### Water Spraying Operation
+
+![](https://projectabstracts.com/wp-content/uploads/2017/08/p-16943-multi-purpose-agricultural5.png)
+
+A water container is used for water storage.
+
+A water pump is used for pumping water to the water sprayer.
+
+The water flows to the sprayer through pipe.
+
+The power for pump is regulated by a toggle switch.
+
 
 ![](https://www.tankonyvtar.hu/hu/tartalom/tamop412A/2011_0009_Harsanyi_Endre-Technical_Knowledge/images/05-06.png)
 
