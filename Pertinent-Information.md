@@ -184,6 +184,17 @@ The power for pump is regulated by a toggle switch.
 
 Rs2000-Rs3000
 
+### information sources
+* https://youtu.be/S0BFd1jPQEc
+
+* https://youtu.be/XP7GoNKcTS4
+
+* https://www.researchgate.net/publication/322629603_Design_and_Fabrication_of_Seed_Sowing_Machine
+
+* https://www.irjet.net/archives/V4/i9/IRJET-V4I9122.pdf
+
+* https://www.agric.wa.gov.au/mycrop/monitoring-sowing-depth
+
 
 
 
