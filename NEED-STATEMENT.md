@@ -41,3 +41,13 @@ Following was the information obtained through basic research and customer inter
 |less time for sowing|1|1|****|1|3|
 |multi seed sowing option|1|1|0|****|2|
 
+1. Less time 
+1. Sow more than one seed at a time
+1. Work on battery backup 
+1. Less weight
+
+### Problem definition 1.1
+Design a seed sowing bot which takes less time for sowing,which has the ability to sow more than one seed at a time and work on battery backup and has less weight.
+
+
+
