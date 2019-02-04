@@ -57,7 +57,9 @@ Design a seed sowing bot which takes less time for sowing,which has the ability 
 
 ### Problem definition 1.2
 
-Design a seed sowing bot which takes less time for sowing,which has the ability to sow more than one seed at a time and work on battery backup and has less weight, which work on batch soil, size about 2:1:1feet(l: b:h),where seed storing capacity is 1kg where only one should be able to control the machine.
+Design a seed sowing bot which takes less time for sowing, which has the ability to sow more than one seed at a time and work on battery backup and has less weight, which work on black soil, size about 2:1:1feet(l: b:h),where seed storing capacity is 1kg, where only one should be able to control the machine.
+
+### Establish functions
 
 
 
