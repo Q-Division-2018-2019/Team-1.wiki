@@ -195,6 +195,12 @@ Rs2000-Rs3000
 
 * https://www.agric.wa.gov.au/mycrop/monitoring-sowing-depth
 
-
-
-
+|Sl.No|Components|Cost(in Rs|
+|-----|---------------------------|----------|
+|1|Arduino Mega|910|
+|2|IR Sensor|60|
+|3| gear DC Motor(60 rpm) |170|
+|4|stepper motor(5 V)|200|
+|5|ULN2003 Driver|50|
+||||
+||||
