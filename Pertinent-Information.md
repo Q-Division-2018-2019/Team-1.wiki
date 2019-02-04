@@ -164,7 +164,7 @@ The power for pump is regulated by a toggle switch.
 
 |NAME OF THE CROP|DIAMETER(IN mm)|DEPTH(in cm)|DISTANCE BTW TWO SEEDS(in cm)|DISTANCE BTW TWO RIDGES(in cm)|SOIL TYPE|
 |----------------|---------------|------------|----------------------|---------------------|---------|
-|wheat|2.5-2.8|4-5|22.5-30|60|Black|
+|wheat|2.5-2.8|4-5|22.5-30|30|Black|
 |onion|2.00-2.375|4-5|2.5-5.0|38|Black|
 |pea|11-15|30|2.4-4.8|32|Black|
 |corn|6.4-8.0|4.8|46|40|Black|
@@ -177,7 +177,7 @@ The power for pump is regulated by a toggle switch.
 |potato|40-144|10|25-38|35|Black|
 |cotton|4.5-8.4|10-12|45|28|Black|
 |ground nut|5-13|4|10|30|Black&Red|
-|beans|6.5-8|5|30|60|Red|
+|beans|6.5-8|5|30|25|Red|
 
 
 ### ESTIMATED COST:
