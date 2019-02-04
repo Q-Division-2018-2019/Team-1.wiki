@@ -36,8 +36,8 @@ Following was the information obtained through basic research and customer inter
 
 |objective|less weight|work on battery|less time for sowing|multi seed sowing option|score|
 |---------|-----------|---------------|--------------------|------------------------|-----|
-| less weight|****|||||
-|work on battery||****||||
-|less time for sowing|||****|||
-|multi seed sowing option||||****||
+| less weight|****|0|0|0|0|
+|work on battery|1|****|0|0|1|
+|less time for sowing|1|1|****|1|3|
+|multi seed sowing option|1|1|0|****|2|
 
