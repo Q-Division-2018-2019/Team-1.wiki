@@ -1,4 +1,4 @@
-1. Need Statement : “Seed Sowing Bot”
+### l1. Need Statement : “Seed Sowing Bot”
 1. Designers: Puneet Chikkaraddi, Somshekhar Swami , Sachin Pattar, Sharanabasava Pattanashetty
 1. Clients: 
 1. Users: Farmers
@@ -14,7 +14,7 @@
 |7|do u want to sow more than one seed at a time|yes|Identify client’s objective|
 |8|how many people should be able to control the machine |only one|Identify constraints|
 |9|how much should be the cost ?|2-3 thousand|Identify constraints|
-|10|what should be weight of the bot|around 70kg|Identify constraints|
+|10|what should be weight of the bot|around 7 kg|Identify constraints|
 |11|how much seed be stored at seed storing compartment| atleast 1 kg|Identify constraints|
 |12|should it give signal when seed get empty?|yes|Establish functions|
 
@@ -48,6 +48,13 @@ Following was the information obtained through basic research and customer inter
 
 ### Problem definition 1.1
 Design a seed sowing bot which takes less time for sowing,which has the ability to sow more than one seed at a time and work on battery backup and has less weight.
+
+### identify the constraints
+1. Work on black soil
+1. Size about 2:1:1feet(l:b:h)
+1. Seed storing capacity is about 1 kg
+1. Weight about 7 kg
+
 
 
 
