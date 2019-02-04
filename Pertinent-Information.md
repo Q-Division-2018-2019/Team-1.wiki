@@ -26,6 +26,7 @@ helps farmers to sow the seeds with less effort and also with less time.
 
 
 ## EXISTING SOLUTIONS TO THE PROBLEM 
+
 ### Putting seeds behind the plough.
 
   ![](https://tse4.mm.bing.net/th?id=OIP.YzrkL4-4gK154CR7vYSLSgHaFj&pid=15.1&P=0&w=206&h=155)
@@ -69,7 +70,7 @@ F1,F2,F3,F4,F5 are different components of machine
 
 Parts-Motor,Shaft,Bearings,Container,Funnel,Wheels,Chain Sprockets, Mounts Supporting Frame,Joints & Fixtures,Screws.
 
-dimension-45 * 40 * 40 centimeters
+Dimensions-45 * 40 * 40 centimeters
 
 
 
@@ -180,6 +181,7 @@ The power for pump is regulated by a toggle switch.
 
 
 ### ESTIMATED COST:
+
 Rs2000-Rs3000
 
 
