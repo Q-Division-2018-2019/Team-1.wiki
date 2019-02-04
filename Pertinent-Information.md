@@ -202,5 +202,12 @@ Rs2000-Rs3000
 |3| gear DC Motor(60 rpm) |170|
 |4|stepper motor(5 V)|200|
 |5|ULN2003 Driver|50|
-||||
-||||
+|6|2CH RELAY module|150|
+|7|SG-90 servo|170|
+|8|adapter(12V 2A)|200|
+|9|chain|300|
+|10|7805 IC|15|
+|11|Resistor box|50|
+|12|wheels(4)|80|
+|13|funel|50|
+|14|sprinkler|100|
