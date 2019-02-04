@@ -156,10 +156,6 @@ The power for pump is regulated by a toggle switch.
 
 
 
-### ESTIMATED COST:
-Rs.4000-Rs.6000
-
-
 
 
 
@@ -183,6 +179,9 @@ Rs.4000-Rs.6000
 |ground nut|5-13|4|10|30|Black&Red|
 |beans|6.5-8|5|30|60|Red|
 
+
+### ESTIMATED COST:
+Rs2000-Rs3000
 
 
 
