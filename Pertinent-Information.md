@@ -161,7 +161,7 @@ The power for pump is regulated by a toggle switch.
 
 ## SEED INFORMATION:
 
-|NAME OF THE CROP|DIAMETER(IN mm)|DEPTH(in cm)|DISTANCE BTW TWO SEEDS|DISTANCE BTW TWO RIDGES|SOIL TYPE|
+|NAME OF THE CROP|DIAMETER(IN mm)|DEPTH(in cm)|DISTANCE BTW TWO SEEDS(in cm)|DISTANCE BTW TWO RIDGES(in cm)|SOIL TYPE|
 |----------------|---------------|------------|----------------------|---------------------|---------|
 |wheat|2.5-2.8|4-5|22.5-30|60|Black|
 |onion|2.00-2.375|4-5|2.5-5.0|38|Black|
