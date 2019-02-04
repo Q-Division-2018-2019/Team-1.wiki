@@ -79,7 +79,7 @@ Design a green gram seed sowing bot which work on dry black soil,which has the a
 
 
 ### Establish functions
-1. Dig the soil according to sowing depth 
+1. Dig the soil with sowing depth 4 cm 
 1. sow the seed for every 10 cm distance
 1. sprinkle the water during seed sowing
 1. level the soil after the sowing is done
