@@ -1,6 +1,6 @@
 ### Need Statement : “Seed Sowing Bot”
 1. Designers: Puneet Chikkaraddi, Somshekhar Swami , Sachin Pattar, Sharanabasava Pattanashetty
-1. Clients: 
+1. Clients:farmers
 1. Users: Farmers
 
 |sl. no|                 QUESTIONS                |          ANSWERS       |This question helps the designer to|
