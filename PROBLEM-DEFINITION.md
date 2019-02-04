@@ -1,4 +1,4 @@
-### l1. Need Statement : “Seed Sowing Bot”
+### Need Statement : “Seed Sowing Bot”
 1. Designers: Puneet Chikkaraddi, Somshekhar Swami , Sachin Pattar, Sharanabasava Pattanashetty
 1. Clients: 
 1. Users: Farmers
@@ -60,6 +60,13 @@ Design a seed sowing bot which takes less time for sowing,which has the ability 
 Design a seed sowing bot which takes less time for sowing, which has the ability to sow more than one seed at a time and work on battery backup and has less weight, which work on black soil, size about 2:1:1feet(l: b:h),where seed storing capacity is 1kg, where only one should be able to control the machine.
 
 ### Establish functions
+1. Dig the soil according to its sowing depth and distance between the seeds
+1. Water along with sowing if water content is less in the soil
+1. Give signal when seed gets empty
+
+### Problem definition 1.3
+
+Design a seed sowing bot which takes less time for sowing, which has the ability to sow more than one seed at a time and work on battery backup and has less weight, which work on black soil, size about 2:1:1feet(l: b:h),where seed storing capacity is 1kg, where only one should be able to control the machine, Which perform the function like digging the soil according to its sowing depth and distance between the seeds, and water at the time of sowing if water content is less in soil, also give signal when seed gets empty in seed storing compartment.
 
 
 
