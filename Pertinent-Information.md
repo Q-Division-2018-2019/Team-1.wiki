@@ -164,7 +164,6 @@ The power for pump is regulated by a toggle switch.
 |NAME OF THE CROP|DIAMETER(IN mm)|DEPTH(in cm)|DISTANCE BTW TWO SEEDS|DISTANCE BTW TWO RIDGES|SOIL TYPE|
 |----------------|---------------|------------|----------------------|---------------------|---------|
 |wheat|2.5-2.8|4-5|22.5-30|60|Black|
-|maize||5|20-30|30|Black|
 |onion|2.00-2.375|4-5|2.5-5.0|38|Black|
 |pea|11-15|30|2.4-4.8|32|Black|
 |corn|6.4-8.0|4.8|46|40|Black|
