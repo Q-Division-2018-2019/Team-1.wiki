@@ -211,3 +211,4 @@ Rs2000-Rs3000
 |12|wheels(4)|80|
 |13|funel|50|
 |14|sprinkler|100|
+||total|2500|
