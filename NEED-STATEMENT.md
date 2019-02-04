@@ -51,9 +51,13 @@ Design a seed sowing bot which takes less time for sowing,which has the ability 
 
 ### identify the constraints
 1. Work on black soil
-1. Size about 2:1:1feet(l:b:h)
+1. Size about 2:1:1feet(l: b:h)
 1. Seed storing capacity is about 1 kg
-1. Weight about 7 kg
+1. Max one person should be able to control 
+
+### Problem definition 1.2
+
+Design a seed sowing bot which takes less time for sowing,which has the ability to sow more than one seed at a time and work on battery backup and has less weight, which work on batch soil, size about 2:1:1feet(l: b:h),where seed storing capacity is 1kg where only one should be able to control the machine.
 
 
 
