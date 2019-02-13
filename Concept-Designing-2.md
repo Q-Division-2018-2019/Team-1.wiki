@@ -21,7 +21,9 @@
 |work in dry black soil|5|
 |sow 20-30 seeds/min|8|
 |less cos|7|
+
 The basic concept selected is: Design 1
+
 # Justification:
 |Design No.|Objective|Score given|Justification|
 |----------|---------|-----------|-------------|
