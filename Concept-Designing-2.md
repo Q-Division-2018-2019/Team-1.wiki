@@ -44,7 +44,16 @@ Seed leveling by a wodden sheet
 
 ![](https://user-images.githubusercontent.com/46917368/52802685-7197f800-30a6-11e9-97b8-7564b163e067.PNG)
 
-The Basic Concept Selected Is: DESIGN 1
+
+Movement of machine by seed drill ground wheel 
+
+Adjustment of plough is fixed 
+
+Seed storage in funnel and dispense by  pulley system
+
+Soil leveler is metal sheet 
+
+###  The Basic Concept Selected Is: DESIGN 1
 
 
 ## Identified and Prioritised Objectives:
