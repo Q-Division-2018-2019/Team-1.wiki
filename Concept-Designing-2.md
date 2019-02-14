@@ -55,7 +55,7 @@ The Basic Concept Selected Is: DESIGN 1
 ||work on battery||
 ||work in dry black soil||
 ||sow 20-30 seeds/min||
-||less cos||
+||less cost||
 |2|sow green gram||
 ||work on battery||
 ||work in dry black soil||
@@ -65,12 +65,12 @@ The Basic Concept Selected Is: DESIGN 1
 ||work on battery||
 ||work in dry black soil||
 ||sow 20-30 seeds/min||
-||less cos||
+||less cost||
 |4|sow green gram||
 ||work on battery||
 ||work in dry black soil||
 ||sow 20-30 seeds/min||
-||less cos||
+||less cost||
 
 ## SELECTION OF DESIGN:
 
