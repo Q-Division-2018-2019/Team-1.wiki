@@ -10,7 +10,10 @@
 Movement of machine by wheels
 
 Adjustment of plough by rack and pinon method
- 
+
+Seed storage and seed picking by special design 
+
+Soil leveling by a metal sheet    
  
 # DESIGN 2:
 
