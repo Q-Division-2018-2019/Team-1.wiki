@@ -88,8 +88,12 @@ _
 -
 ## SUB-SYSTEMS IDENTIFIED:
 
-# Conceptual Designs:
+## Conceptual Designs:
 
-DESIGN 1:
+# DESIGN 1:
 
 ![](https://user-images.githubusercontent.com/46917368/52803498-30a0e300-30a8-11e9-9d57-07df1a6240b4.PNG)
+
+# DESIGN 2:
+
+![](https://user-images.githubusercontent.com/46917368/52802648-60e78200-30a6-11e9-8ebf-9fd77bfb87d8.PNG)
