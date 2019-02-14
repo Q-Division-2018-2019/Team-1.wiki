@@ -30,7 +30,7 @@
 
 # DESIGN 1:
 
-https://user-images.githubusercontent.com/46917368/52804525-6941bc00-30aa-11e9-930d-848ad921fc56.PNG
+![](https://user-images.githubusercontent.com/46917368/52804525-6941bc00-30aa-11e9-930d-848ad921fc56.PNG)
 
 # DESIGN 2:
 
@@ -44,7 +44,7 @@ https://user-images.githubusercontent.com/46917368/52804525-6941bc00-30aa-11e9-9
 
 ![](https://user-images.githubusercontent.com/46917368/52802685-7197f800-30a6-11e9-97b8-7564b163e067.PNG)
 
-The Basic Concept Selected Is: #Design 1
+The Basic Concept Selected Is: DESIGN 1
 
 ## Justification:
 
@@ -73,7 +73,7 @@ The Basic Concept Selected Is: #Design 1
 
 ## SELECTION OF DESIGN:
 
-According to the #PUGH chart, #DESIGN 1 scores the highest and is the best among the 4 Designs. So, #DESIGN 1 is selected .
+According to the PUGH chart, DESIGN 1 scores the highest and is the best among the 4 Designs. So, DESIGN 1 is selected .
 -
 -
 -
