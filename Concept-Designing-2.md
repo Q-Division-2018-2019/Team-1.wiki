@@ -1,4 +1,4 @@
-## Identified and Prioritised objectives:
+## Identified and Prioritised Objectives:
 
 1. Sow green gram
 1. Work on battery
