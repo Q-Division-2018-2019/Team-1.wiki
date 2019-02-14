@@ -38,7 +38,11 @@ https://user-images.githubusercontent.com/46917368/52804525-6941bc00-30aa-11e9-9
 
 #DESIGN 3:
 
+
+
 #DESIGN 4:
+
+![](https://user-images.githubusercontent.com/46917368/52802685-7197f800-30a6-11e9-97b8-7564b163e067.PNG)
 
 The Basic Concept Selected Is: #Design 1
 
