@@ -36,11 +36,12 @@
 
 ![](https://user-images.githubusercontent.com/46917368/52802648-60e78200-30a6-11e9-8ebf-9fd77bfb87d8.PNG)
 
-#DESIGN 3:
+# DESIGN 3:
+
+![](https://user-images.githubusercontent.com/46917368/52804971-8925af80-30ab-11e9-8eca-e04536fdb965.PNG)
 
 
-
-#DESIGN 4:
+# DESIGN 4:
 
 ![](https://user-images.githubusercontent.com/46917368/52802685-7197f800-30a6-11e9-97b8-7564b163e067.PNG)
 
