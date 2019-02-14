@@ -7,6 +7,11 @@
 
 ![](https://user-images.githubusercontent.com/46917368/52804525-6941bc00-30aa-11e9-930d-848ad921fc56.PNG)
 
+Movement of machine by wheels
+
+Adjustment of plough by rack and pinon method
+ 
+ 
 # DESIGN 2:
 
 ![](https://user-images.githubusercontent.com/46917368/52802648-60e78200-30a6-11e9-8ebf-9fd77bfb87d8.PNG)
