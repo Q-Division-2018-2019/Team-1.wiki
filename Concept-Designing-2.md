@@ -97,3 +97,7 @@ _
 # DESIGN 2:
 
 ![](https://user-images.githubusercontent.com/46917368/52802648-60e78200-30a6-11e9-8ebf-9fd77bfb87d8.PNG)
+
+#DESIGN 3:
+
+#DESIGN 4:
