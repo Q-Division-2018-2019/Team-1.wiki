@@ -30,7 +30,7 @@
 
 # DESIGN 1:
 
-![](https://user-images.githubusercontent.com/46917368/52803498-30a0e300-30a8-11e9-9d57-07df1a6240b4.PNG)![](https://user-images.githubusercontent.com/46917368/52802605-4dd4b200-30a6-11e9-8595-e586be64435d.PNG)
+https://user-images.githubusercontent.com/46917368/52804525-6941bc00-30aa-11e9-930d-848ad921fc56.PNG
 
 # DESIGN 2:
 
