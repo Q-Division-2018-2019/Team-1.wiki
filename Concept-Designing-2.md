@@ -1,11 +1,13 @@
-# Identified and prioritised objectives:
-1. sow green gram
-1. work on battery
-1. work in dry black soil
-1. sow 20-30 seeds/min
-1. less cos
+# Identified and Prioritised objectives:
+
+1. Sow green gram
+1. Work on battery
+1. Work in dry black soil
+1. Sow 20-30 seeds/min
+1. Less cost
 
 # Weightage for the objectives:
+
 |objectives|Weightage|
 |----------|---------|
 |sow green gram|10|
@@ -13,16 +15,16 @@
 |work in dry black soil|5|
 |sow 20-30 seeds/min|8|
 |less cos|7|
-# PUGH Chart:
+## PUGH Chart:
 |Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 |----------|---------|--------|--------|--------|--------|
-|sow green gram|10|
-|work on battery|6|
-|work in dry black soil|5|
-|sow 20-30 seeds/min|8|
-|less cos|7|
+|Sow green gram|10|
+|Work on battery|6|
+|Work in dry black soil|5|
+|Sow 20-30 seeds/min|8|
+|Less cos|7|
 
-The basic concept selected is: Design 1
+The Basic Concept Selected Is: #Design 1
 
 # Justification:
 |Design No.|Objective|Score given|Justification|
@@ -47,22 +49,25 @@ The basic concept selected is: Design 1
 ||work in dry black soil||
 ||sow 20-30 seeds/min||
 ||less cos||
-# Selection of design
-According to the PUGH chart, design 1 scores the highest and is the best among the 4 designs. So, design 1 is selected .
+
+#SELECTION OF DESIGN:
+
+According to the #PUGH chart, #DESIGN 1 scores the highest and is the best among the 4 Designs. So, #DESIGN 1 is selected .
 -
 -
 -
 -
 -
-Function Tree:
+## FUNCTION TREE:
 _
 -
 -
 -
 -
 -
-## Function and sub-functions
-|Sr.no|Function|Subfunctions|
+## FUNCTIONS AND SUB-FUNCTIONS:
+
+|Sl.No|Functions|Sub-functions|
 |-----|--------|------------|
 ||
 ||
@@ -70,7 +75,7 @@ _
 ||
 ||
 
-## Clustering of the systems
+## CLUSTERING OF THE SYSTEMS:
 -
 -
 -
@@ -78,5 +83,5 @@ _
 -
 -
 -
-## Subsystems identified
+## SUB-SYSTEMS IDENTIFIED:
 
