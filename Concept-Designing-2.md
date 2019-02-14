@@ -19,6 +19,15 @@ Soil leveling by a metal sheet
 
 ![](https://user-images.githubusercontent.com/46917368/52802648-60e78200-30a6-11e9-8ebf-9fd77bfb87d8.PNG)
 
+
+movement of machine by track chain
+
+Adjustment of plough by links
+
+Seed storage in bottle and seed picking by screw conveyor
+
+Soil leveling by a wodden sheet
+
 # DESIGN 3:
 
 ![](https://user-images.githubusercontent.com/46917368/52804971-8925af80-30ab-11e9-8eca-e04536fdb965.PNG)
