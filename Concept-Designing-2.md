@@ -1,3 +1,28 @@
+
+## Conceptual Designs:
+
+
+
+# DESIGN 1:
+
+![](https://user-images.githubusercontent.com/46917368/52804525-6941bc00-30aa-11e9-930d-848ad921fc56.PNG)
+
+# DESIGN 2:
+
+![](https://user-images.githubusercontent.com/46917368/52802648-60e78200-30a6-11e9-8ebf-9fd77bfb87d8.PNG)
+
+# DESIGN 3:
+
+![](https://user-images.githubusercontent.com/46917368/52804971-8925af80-30ab-11e9-8eca-e04536fdb965.PNG)
+
+
+# DESIGN 4:
+
+![](https://user-images.githubusercontent.com/46917368/52802685-7197f800-30a6-11e9-97b8-7564b163e067.PNG)
+
+The Basic Concept Selected Is: DESIGN 1
+
+
 ## Identified and Prioritised Objectives:
 
 1. Sow green gram
@@ -26,26 +51,6 @@
 |Sow 20-30 seeds/min|8|
 |Less cost|7|
 
-## Conceptual Designs:
-
-# DESIGN 1:
-
-![](https://user-images.githubusercontent.com/46917368/52804525-6941bc00-30aa-11e9-930d-848ad921fc56.PNG)
-
-# DESIGN 2:
-
-![](https://user-images.githubusercontent.com/46917368/52802648-60e78200-30a6-11e9-8ebf-9fd77bfb87d8.PNG)
-
-# DESIGN 3:
-
-![](https://user-images.githubusercontent.com/46917368/52804971-8925af80-30ab-11e9-8eca-e04536fdb965.PNG)
-
-
-# DESIGN 4:
-
-![](https://user-images.githubusercontent.com/46917368/52802685-7197f800-30a6-11e9-97b8-7564b163e067.PNG)
-
-The Basic Concept Selected Is: DESIGN 1
 
 ## Justification:
 
