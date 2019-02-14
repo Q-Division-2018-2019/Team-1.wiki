@@ -6,7 +6,7 @@
 1. Sow 20-30 seeds/min
 1. Less cost
 
-# Weightage for the objectives:
+# Weightage For The Objectives:
 
 |objectives|Weightage|
 |----------|---------|
@@ -50,7 +50,7 @@ The Basic Concept Selected Is: #Design 1
 ||sow 20-30 seeds/min||
 ||less cos||
 
-#SELECTION OF DESIGN:
+# SELECTION OF DESIGN:
 
 According to the #PUGH chart, #DESIGN 1 scores the highest and is the best among the 4 Designs. So, #DESIGN 1 is selected .
 -
@@ -58,14 +58,15 @@ According to the #PUGH chart, #DESIGN 1 scores the highest and is the best among
 -
 -
 -
-## FUNCTION TREE:
+# FUNCTION TREE:
 _
 -
 -
 -
 -
 -
-## FUNCTIONS AND SUB-FUNCTIONS:
+
+# FUNCTIONS AND SUB-FUNCTIONS:
 
 |Sl.No|Functions|Sub-functions|
 |-----|--------|------------|
@@ -75,7 +76,7 @@ _
 ||
 ||
 
-## CLUSTERING OF THE SYSTEMS:
+# CLUSTERING OF THE SYSTEMS:
 -
 -
 -
@@ -83,5 +84,5 @@ _
 -
 -
 -
-## SUB-SYSTEMS IDENTIFIED:
+# SUB-SYSTEMS IDENTIFIED:
 
