@@ -75,11 +75,9 @@ The Basic Concept Selected Is: DESIGN 1
 ## SELECTION OF DESIGN:
 
 According to the PUGH chart, DESIGN 1 scores the highest and is the best among the 4 Designs. So, DESIGN 1 is selected .
--
--
--
--
--
+
+![](https://user-images.githubusercontent.com/46917368/52804525-6941bc00-30aa-11e9-930d-848ad921fc56.PNG)
+
 ## FUNCTION TREE:
 _
 -
