@@ -32,6 +32,13 @@ Soil leveling by a wodden sheet
 
 ![](https://user-images.githubusercontent.com/46917368/52804971-8925af80-30ab-11e9-8eca-e04536fdb965.PNG)
 
+Movement of machine by wheels 
+
+Adjustment of plough is fixed 
+
+Seed storage in seed hopper and seed picker by funnel system 
+
+Seed leveling by a wodden sheet  
 
 # DESIGN 4:
 
