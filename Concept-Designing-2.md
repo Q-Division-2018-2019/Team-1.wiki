@@ -8,7 +8,7 @@
 
 ## Weightage For The Objectives:
 
-|objectives|Weightage|
+|Objectives|Weightage|
 |----------|---------|
 |sow green gram|10|
 |work on battery|6|
@@ -24,7 +24,7 @@
 |Work on battery|6|
 |Work in dry black soil|5|
 |Sow 20-30 seeds/min|8|
-|Less cos|7|
+|Less cost|7|
 
 The Basic Concept Selected Is: #Design 1
 
