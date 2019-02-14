@@ -1,4 +1,4 @@
-# Identified and Prioritised objectives:
+## Identified and Prioritised objectives:
 
 1. Sow green gram
 1. Work on battery
@@ -6,7 +6,7 @@
 1. Sow 20-30 seeds/min
 1. Less cost
 
-# Weightage For The Objectives:
+## Weightage For The Objectives:
 
 |objectives|Weightage|
 |----------|---------|
@@ -15,7 +15,9 @@
 |work in dry black soil|5|
 |sow 20-30 seeds/min|8|
 |less cos|7|
+
 ## PUGH Chart:
+
 |Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 |----------|---------|--------|--------|--------|--------|
 |Sow green gram|10|
@@ -26,7 +28,7 @@
 
 The Basic Concept Selected Is: #Design 1
 
-# Justification:
+## Justification:
 |Design No.|Objective|Score given|Justification|
 |----------|---------|-----------|-------------|
 |1|sow green gram||
@@ -50,7 +52,7 @@ The Basic Concept Selected Is: #Design 1
 ||sow 20-30 seeds/min||
 ||less cos||
 
-# SELECTION OF DESIGN:
+## SELECTION OF DESIGN:
 
 According to the #PUGH chart, #DESIGN 1 scores the highest and is the best among the 4 Designs. So, #DESIGN 1 is selected .
 -
@@ -58,7 +60,7 @@ According to the #PUGH chart, #DESIGN 1 scores the highest and is the best among
 -
 -
 -
-# FUNCTION TREE:
+## FUNCTION TREE:
 _
 -
 -
@@ -66,7 +68,7 @@ _
 -
 -
 
-# FUNCTIONS AND SUB-FUNCTIONS:
+## FUNCTIONS AND SUB-FUNCTIONS:
 
 |Sl.No|Functions|Sub-functions|
 |-----|--------|------------|
@@ -76,7 +78,7 @@ _
 ||
 ||
 
-# CLUSTERING OF THE SYSTEMS:
+## CLUSTERING OF THE SYSTEMS:
 -
 -
 -
@@ -84,5 +86,5 @@ _
 -
 -
 -
-# SUB-SYSTEMS IDENTIFIED:
+## SUB-SYSTEMS IDENTIFIED:
 
