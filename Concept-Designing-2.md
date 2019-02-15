@@ -53,8 +53,6 @@ Seed storage in funnel and dispense by  pulley system
 
 Soil leveler is metal sheet 
 
-###  The Basic Concept Selected Is: DESIGN 1
-
 
 ## Identified and Prioritised Objectives:
 
@@ -72,17 +70,20 @@ Soil leveler is metal sheet
 |work on battery|6|
 |work in dry black soil|5|
 |sow 20-30 seeds/min|8|
-|less cos|7|
+|less cost|7|
 
 ## PUGH Chart:
 
 |Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 |----------|---------|--------|--------|--------|--------|
-|Sow green gram|10|
-|Work on battery|6|
-|Work in dry black soil|5|
-|Sow 20-30 seeds/min|8|
-|Less cost|7|
+|Sow green gram|10|0|datum|0|0|
+|Work on battery|6|+1|datum|-1|0|
+|Work in dry black soil|5|+1|datum|+1|-1|
+|Sow 20-30 seeds/min|8|+2|datum|-1|-1|
+|Less cost|7|+1|datum|+1|+1|
+|+score||34|datum|12|
+|-score||0|datum|14|
+|total|||datum|
 
 
 ## Justification:
