@@ -120,6 +120,7 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 ## FUNCTION TREE:
 
 
+![](https://user-images.githubusercontent.com/46940847/52850594-df413400-3139-11e9-9343-64ceabe6df9b.jpg)
 
 
 
