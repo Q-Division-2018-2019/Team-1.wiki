@@ -81,9 +81,9 @@ Soil leveler is metal sheet
 |Work in dry black soil|5|+1|datum|+1|-1|
 |Sow 20-30 seeds/min|8|+2|datum|-1|-1|
 |Less cost|7|+1|datum|+1|+1|
-|+score||34|datum|12|
-|-score||0|datum|14|
-|total|||datum|
+|+score||34|datum|12|7|
+|-score||0|datum|14|13|
+|total||34|datum|-2|-6|
 
 
 ## Justification:
