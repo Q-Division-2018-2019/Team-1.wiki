@@ -143,7 +143,7 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 
 ## CLUSTERING OF THE SYSTEMS:
 
-![](https://user-images.githubusercontent.com/46917368/52896199-60f09a80-31ea-11e9-94ab-f7a7e1769212.jpeg)
+![](https://user-images.githubusercontent.com/46917368/52896530-87650480-31ef-11e9-8976-e3dea9d77531.jpeg)
 
 ## SUB-SYSTEMS IDENTIFIED:
 
