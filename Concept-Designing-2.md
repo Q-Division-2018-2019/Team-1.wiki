@@ -66,50 +66,52 @@ faster sowing
 
 |Objectives|Weightage|
 |----------|---------|
-|shouldn't destroy the seed|10|
-|shouldn't waste the seed|6|
+|shouldn't destroy the seed|9|
+|shouldn't waste the seed|8|
 |less cost|5|
-|faster sowing|8|
-||7|
+|faster sowing|6|
+
 
 ## PUGH Chart:
 
 |Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 |----------|---------|--------|--------|--------|--------|
-|Sow green gram|10|0|datum|0|0|
-|Work on battery|6|+1|datum|-1|0|
-|Work in dry black soil|5|+1|datum|+1|-1|
-|Sow 20-30 seeds/min|8|+2|datum|-1|-1|
-|Less cost|7|+1|datum|+1|+1|
-|+score||34|datum|12|7|
-|-score||0|datum|14|13|
-|total||34|datum|-2|-6|
+|shouldn't destroy the seed|9|0|datum|-|0|
+|shouldn't waste the seed|8|0|datum|--|-|
+|faster sowing|6|++|datum|0|-1|
+|less cost|5|+|datum|+|++|
+|+score||17|datum|5|10|
+|-score||0|datum|25|14|
+|total||17|datum|-20|-4|
 
 
 ## Justification:
 
 |Design No.|Objective|Score given|Justification|
 |----------|---------|-----------|-------------|
-|1|sow green gram||
-||work on battery||
-||work in dry black soil||
-||sow 20-30 seeds/min||
+|1|shouldn't destroy the seed||
+||shouldn't waste the seed||
+||faster sowing||
+||faster sowing||
 ||less cost||
-|2|sow green gram||
-||work on battery||
-||work in dry black soil||
-||sow 20-30 seeds/min||
-||less cos||
-|3|sow green gram||
-||work on battery||
-||work in dry black soil||
-||sow 20-30 seeds/min||
+|2|shouldn't destroy the seed||
+||shouldn't waste the seed||
+||faster sowing||
+||faster sowing||
 ||less cost||
-|4|sow green gram||
-||work on battery||
-||work in dry black soil||
-||sow 20-30 seeds/min||
+|3|shouldn't destroy the seed||
+||shouldn't waste the seed||
+||faster sowing||
+||faster sowing||
 ||less cost||
+|4|shouldn't destroy the seed||
+||shouldn't waste the seed||
+||faster sowing||
+||faster sowing||
+||less cost||
+
+
+
 
 ## SELECTION OF DESIGN:
 
@@ -146,4 +148,6 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 ![](https://user-images.githubusercontent.com/46917368/52896530-87650480-31ef-11e9-8976-e3dea9d77531.jpeg)
 
 ## SUB-SYSTEMS IDENTIFIED:
+
+
 
