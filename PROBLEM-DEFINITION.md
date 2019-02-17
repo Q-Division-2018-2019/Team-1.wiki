@@ -7,9 +7,9 @@
 |------|------------------------------------------|------------------------|-----------------------------------|
 |1|what kind of features do u want|machine should dig soil according to respective sowing depth and water if moisture is less in soil|Establish functions| 
 |2|which seed do you want to sow|green gram|Identify client’s objective|
-|3|What power source it should use?|battery|Identify client’s objective|
-|4|how much time it should use for sowing|10-20 per minute|Identify client’s objective|
-|5|on what kind of soil u want to use the bot|dry black soil|Identify objective|
+|3|What power source it should use?|battery|Identify client’s constraints|
+|4|how much time it should use for sowing|10-20 per minute|Identify client’s constraints|
+|5|on what kind of soil u want to use the bot|dry black soil|Identify constraints|
 |6|What should be the size of the machine?|1:2:1(l: b:h)|Identify constraints|
 |7|what is the sowing depth?|4cm|Identify constraints|
 |8|how many people should be able to control the machine |only one|Identify constraints|
@@ -23,7 +23,7 @@
 |16|how much water do you want to store|3 ilrs|Identify constraints|
 |17|do you want to level the soil after sowing ?|yes|Establish functions|
 |18|what is the distance between two seeds|10 cm|Identify constraints|
-
+|19|what other objective you want|seed should not be destroyed and should not be wasted| Identify objective|
 
 
 
@@ -38,29 +38,26 @@ Following was the information obtained through basic research and customer inter
 |Based on the client’s need it should water if there is less water in soil|bot should have separate compartment for water storage and water sprinkler should be attached| 
 
 ## list of design objectives
-* sow green gram
-* work on battery
-* work in dry  black soil
-* multi seed sowing option
-* sow 20-30 seeds/min
+* should not destroy the seed 
+* should not waste the seed
+* faster sowing
 * less cost
 
-|objective|less cost|work on battery|sow green gram|sow 20-30 seeds/min|work in dry black soil|score|
-|---------|---------|---------------|--------------|-------------------|----------------------|-----|
-| less cost|****|0|0|0|0|0|
-|work on battery|1|****|0|0|0|1|
-|sow green gram|1|1|****|1|1|4|
-|sow 20-30 seeds/min|1|1|0|****|0|2|
-|work in dry black soil|1|1|0|1|****|3|
+|objective|less cost|should not destroy the seed |should not waste the seed|faster sowing|score|
+|---------|---------|----------------------------|-------------------------|-------------|-----|
+|less cost|****|0|0|0|0|0|
+|should not destroy the seed|1|****|1|1|3|
+|should not waste the seed|1|0|****|1|2|
+|faster sowing|1|0|0|****|0|1|
 
-1. sow green gram
-1. work in dry black soil
-1. sow 20-30 seeds/min
-1. work on battery
+1. should not destroy the seed
+1. should not waste the seed
+1. faster sowing
 1. less cost
 
+
 ### Problem definition 1.1
-Design a green gram seed sowing bot which work on dry black soil,which has the ability to sow 20-30 seeds/min and work on battery backup and costs less.
+Design a green gram seed sowing bot which should not destroy the seed and waste the seed with faster sowing and less cost
 
 ### identify the constraints
 1. weight is about 7 kg
@@ -71,14 +68,18 @@ Design a green gram seed sowing bot which work on dry black soil,which has the a
 1. Seed storing capacity is about 1 kg
 1. water storing capacity 3 ltrs
 1. Max one person should be able to control
-1. work atleast 3 hours 
+1. work atleast 3 hours
+1. work on battery
+1. work in dry  black soil
+ 
 
 ### Problem definition 1.2
-Design a green gram seed sowing bot which work on dry black soil,which has the ability to sow 20-30 seeds/min and work on battery backup and costs less.which  weighs about 7 kg, size about 2:1:1 feet(l: b:h) and sow the seed at 4 cm depth, 10 cm apart and with ridge length 30 cm .bot having seed storing capacity of 1 kg and water storing capacity 3 ltrs and works 3 hours continuously.
+Design a green gram seed sowing bot which should not destroy the seed and waste the seed with faster sowing and less cost which work on dry black soil, and work on battery backup and costs less. which  weighs about 7 kg, size about 2:1:1 feet(l: b:h) and sow the seed at 4 cm depth, 10 cm apart and with ridge length 30 cm .bot having seed storing capacity of 1 kg and water storing capacity 3 ltrs and works 3 hours continuously.
 
 
 
 ### Establish functions
+1. sow green gram
 1. Dig the soil with sowing depth 4 cm 
 1. sow the seed for every 10 cm distance
 1. sprinkle the water during seed sowing
@@ -87,7 +88,7 @@ Design a green gram seed sowing bot which work on dry black soil,which has the a
 
 ### Problem definition 1.3
 
-Design a green gram seed sowing bot which work on dry black soil,which has the ability to sow 20-30 seeds/min and work on battery backup and costs less.which  weighs about 7 kg, size about 2:1:1 feet(l: b:h) and sow the seed at 4 cm depth, 10 cm apart and with ridge length 30 cm .bot having seed storing capacity of 1 kg and water storing capacity of 3 ltrs and works 3 hours continuously, which perform the functions like digging the soil with 4 cm depth and sow the seed at every 10 cm intervals, sprinkle the water during seed sowing and level the soil after sowing.and also give signal when seed and water gets empty in storing compartment.  
+Design a green gram seed sowing bot which should not destroy the seed and waste the seed with faster sowing and less cost which work on dry black soil, and work on battery backup and costs less.which  weighs about 7 kg, size about 2:1:1 feet(l: b:h) and sow the seed at 4 cm depth, 10 cm apart and with ridge length 30 cm .bot having seed storing capacity of 1 kg and water storing capacity of 3 ltrs and works 3 hours continuously, which perform the functions like digging the soil with 4 cm depth and sow the seed at every 10 cm intervals, sprinkle the water during seed sowing and level the soil after sowing.and also give signal when seed and water gets empty in storing compartment.  
 
 
 
