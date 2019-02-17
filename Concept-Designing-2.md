@@ -152,6 +152,65 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 ![](https://user-images.githubusercontent.com/46917368/52896530-87650480-31ef-11e9-8976-e3dea9d77531.jpeg)
 
 ## SUB-SYSTEMS IDENTIFIED:
+* holding and movement system system 
+* seed storing system
+* seed transfer system
+* sensing system
+
+## Interactions between subsystems
+### 1. holding and movement system system
+
+||seed storing system|seed transfer system|sensing system|
+|-|-------------------|--------------------|--------------|
+|Material|0|1|0|
+|Data|0|0|0|
+|Energy|0|0|0|
+|Spatial arrangements|0|1|0|
+
+### Justifications:
+**holding and movement system system -->seed transfer system (Spatial arrangements):** holding and movement system system and seed transfer system are attached to each other in order to transfer the seed from seed transfer system to plough.
+**(Material)**: seeds are transferred. 
+
+### 2.seed storing system
+
+||holding and movement system system|seed transfer system|sensing system|
+|-|-------------------|--------------------|--------------|
+|Material|0|1|0|
+|Data|0|0|0|
+|Energy|0|0|0|
+|Spatial arrangements|0|1|1|
+
+### Justifications:
+**seed storing system-->seed transfer system(material):** transfer of seeds from storing compartment to transfer system.
+**(spatial arrangement)** between storing system and seed transfer system in order to separate single seed from heap of seed.
+**(spatial arrangement)** between storing system and sensing system in order to sense the presence or absence of seed.
+
+### seed transfer system
+
+||seed storing system|holding and movement system system|sensing system|
+|-|-------------------|--------------------|--------------|
+|Material|0|1|0|
+|Data|0|0|0|
+|Energy|0|0|0|
+|Spatial arrangements|0|1|0|
+
+**seed transfer system -->holding and movement system system (Spatial arrangements):** holding and movement system system and seed transfer system are attached to each other in order to transfer the seed from seed transfer system to plough.
+**(Material)**: seeds are transferred.
+
+### sensing system
+||seed storing system|seed transfer system|holding and movement system system|
+|-|-------------------|--------------------|--------------|
+|Material|0|0|0|
+|Data|0|0|0|
+|Energy|0|0|0|
+|Spatial arrangements|1|0|0|
+
+**sensing system-->seed storing system(spatial arrangement)** between storing system and sensing system in order to sense the presence or absence of seed.
+
+
+
+
+
 
 
 
