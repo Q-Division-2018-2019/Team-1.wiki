@@ -78,37 +78,33 @@ faster sowing
 |----------|---------|--------|--------|--------|--------|
 |shouldn't destroy the seed|9|0|datum|-|0|
 |shouldn't waste the seed|8|0|datum|--|-|
-|faster sowing|6|++|datum|0|-1|
+|faster sowing|6|++|datum|0|-|
 |less cost|5|+|datum|+|++|
-|+score||17|datum|5|10|
-|-score||0|datum|25|14|
-|total||17|datum|-20|-4|
+|+score||17|0|5|10|
+|-score||0|0|25|14|
+|total||17|0|-20|-4|
 
 
 ## Justification:
 
 |Design No.|Objective|Score given|Justification|
 |----------|---------|-----------|-------------|
-|1|shouldn't destroy the seed||
-||shouldn't waste the seed||
-||faster sowing||
-||faster sowing||
-||less cost||
-|2|shouldn't destroy the seed||
-||shouldn't waste the seed||
-||faster sowing||
-||faster sowing||
-||less cost||
-|3|shouldn't destroy the seed||
-||shouldn't waste the seed||
-||faster sowing||
-||faster sowing||
-||less cost||
-|4|shouldn't destroy the seed||
-||shouldn't waste the seed||
-||faster sowing||
-||faster sowing||
-||less cost||
+|1|shouldn't destroy the seed|0|
+||shouldn't waste the seed|0|
+||faster sowing|+12|
+||less cost|+5|
+|2|shouldn't destroy the seed|0|
+||shouldn't waste the seed|0|
+||faster sowing|0|
+||less cost|0|
+|3|shouldn't destroy the seed|-9|
+||shouldn't waste the seed|-16|
+||faster sowing|0|
+||less cost|+5|
+|4|shouldn't destroy the seed|0|
+||shouldn't waste the seed|-8|
+||faster sowing|-6|
+||less cost|+10|
 
 
 
