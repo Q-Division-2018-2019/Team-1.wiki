@@ -89,22 +89,22 @@ faster sowing
 
 |Design No.|Objective|Score given|Justification|
 |----------|---------|-----------|-------------|
-|1|shouldn't destroy the seed|0|
-||shouldn't waste the seed|0|
-||faster sowing|+12|
-||less cost|+5|
-|2|shouldn't destroy the seed|0|
-||shouldn't waste the seed|0|
-||faster sowing|0|
-||less cost|0|
-|3|shouldn't destroy the seed|-9|
-||shouldn't waste the seed|-16|
-||faster sowing|0|
-||less cost|+5|
-|4|shouldn't destroy the seed|0|
-||shouldn't waste the seed|-8|
-||faster sowing|-6|
-||less cost|+10|
+|1|shouldn't destroy the seed|0|in both the cases seed is not destroyed because no crushing mechanism is attatched|
+||shouldn't waste the seed|0|since in both the designs dispensing of seed is done in closed system, therefore no wastage of seeds| 
+||faster sowing|+12|since wheel is best for black soil than chain system, movement of bot is speed |
+||less cost|+5|both Track chain and water bag cost more than wheel and plastic tub|
+|2|shouldn't destroy the seed|0|-
+||shouldn't waste the seed|0|-
+||faster sowing|0|-
+||less cost|0|-
+|3|shouldn't destroy the seed|-9|more possibilities of seed destroy can happen when seeds passes through rotating sustem after seed passes through funnel
+||faster sowing|0|compared to design 2 in both the cases frequency of seed sowing is same |
+||shouldn't waste the seed|-16|seeds can be wasted when seeds are transferred from seed hopper to funnel| 
+||less cost|+5|no complected systems are used| 
+|4|shouldn't destroy the seed|0|no seeds are destroyed since seeds are stored and transferred  in simple mechanism|
+||shouldn't waste the seed|-8|seeds can spill out/bounce(gravity system is used)  when they are transferred from rotating  system to funnel|
+||faster sowing|-6|since drill ground wheel is used more power is required to move the bot, movement of bot can be slow|
+||less cost|+10|simple systems are used |
 
 
 
@@ -133,11 +133,19 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 
 |Sl.No|Functions|Sub-functions|
 |-----|--------|------------|
-||
-||
-||
-||
-||
+|1|Digging soil|Holding plough|
+|||Moving|
+|2|Sowing seed|Storing of seed|
+|||picking|
+|||Seed dropping|
+|3|Leveling soil|Holding|
+|||orientation|
+|4|signal|Sense presence of seed & water|
+|||Indication|
+|5|Water sprinkler|Water storing|
+|||Pumping water|
+|||sprinkling|
+
 
 ## CLUSTERING OF THE SYSTEMS:
 
