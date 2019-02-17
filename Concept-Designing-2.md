@@ -56,21 +56,21 @@ Soil leveler is metal sheet
 
 ## Identified and Prioritised Objectives:
 
-1. Sow green gram
-1. Work on battery
-1. Work in dry black soil
-1. Sow 20-30 seeds/min
-1. Less cost
+shouldn't destroy the seed
+shouldn't waste the seed
+less cost
+faster sowing
+
 
 ## Weightage For The Objectives:
 
 |Objectives|Weightage|
 |----------|---------|
-|sow green gram|10|
-|work on battery|6|
-|work in dry black soil|5|
-|sow 20-30 seeds/min|8|
-|less cost|7|
+|shouldn't destroy the seed|10|
+|shouldn't waste the seed|6|
+|less cost|5|
+|faster sowing|8|
+||7|
 
 ## PUGH Chart:
 
