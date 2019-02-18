@@ -111,7 +111,7 @@ Soil leveler is metal sheet
 ||shouldn't waste the seed|-8|seeds can spill out/bounce(gravity system is used)  when they are transferred from rotating  system to funnel|
 ||faster sowing|-6|since drill ground wheel is used more power is required to move the bot, movement of bot can be slow|
 ||less cost|+10|simple systems are used |
-||maintain specified distance|no seeds are destroyed since seeds are stored and transferred  in simple mechanism|
+||maintain specified distance|-14|no seeds are destroyed since seeds are stored and transferred  in simple mechanism|
 
 
 
