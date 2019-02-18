@@ -175,12 +175,13 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 |Spatial arrangements|0|1|0|
 
 ### Justifications:
+
 * **holding and movement system system -->seed transfer system (Spatial arrangements):** holding and movement system system and seed transfer system are attached to each other in order to transfer the seed from seed transfer system to plough.
 * **(Material)**: seeds are transferred. 
 
 ## 2.Seed storing system
 
-||holding and movement system system|seed transfer system|sensing system|
+||holding and movement system|seed transfer system|sensing system|
 |-|-------------------|--------------------|--------------|
 |Material|0|1|0|
 |Data|0|0|0|
@@ -188,13 +189,14 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 |Spatial arrangements|0|1|1|
 
 ### Justifications:
+
 * **seed storing system-->seed transfer system(material):** transfer of seeds from storing compartment to transfer system.
 * **seed storing system-->seed transfer system(spatial arrangement)** between storing system and seed transfer system in order to separate single seed from heap of seed.
 * **seed storing system-->sensing system(spatial arrangement)** between storing system and sensing system in order to sense the presence or absence of seed.
 
 ## 3.seed transfer system
 
-||seed storing system|holding and movement system system|sensing system|
+||seed storing system|holding and movement system|sensing system|
 |-|-------------------|--------------------|--------------|
 |Material|0|1|0|
 |Data|0|0|0|
@@ -208,7 +210,7 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 
 ## 4.Sensing system
 
-||seed storing system|seed transfer system|holding and movement system system|
+||seed storing system|seed transfer system|holding and movement system|
 |-|-------------------|--------------------|--------------|
 |Material|0|0|0|
 |Data|0|0|0|
