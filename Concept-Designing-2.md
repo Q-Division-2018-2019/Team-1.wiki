@@ -20,7 +20,7 @@
 ![](https://user-images.githubusercontent.com/46917368/52802648-60e78200-30a6-11e9-8ebf-9fd77bfb87d8.PNG)
 
 
-> movement of machine by track chain
+> Movement of machine by track chain wheels.
 
 > Adjustment of plough by links
 
@@ -95,27 +95,27 @@
 ## Justification:
 
 |Design No.|Objective|Score given|Justification|
-|----------|---------|-----------|-------------|
+|----------|---------|-----------|--------------------------|
 |1|Shouldn't destroy the seed|0|in both the cases seed is not destroyed because no crushing mechanism is attatched|
 ||Shouldn't waste the seed|0|since in both the designs dispensing of seed is done in closed system, therefore no wastage of seeds| 
 ||Faster sowing|+12|since wheel is best for black soil than chain system, movement of bot is speed |
 ||Less cost|+5|both Track chain and water bag cost more than wheel and plastic tub|
 ||Maintain specified distance|+7|it exactly maintains proper distance between two seed and between two ridges(see subsystem 1)|
-|2|shouldn't destroy the seed|0|-
-||shouldn't waste the seed|0|-
-||faster sowing|0|-
-||less cost|0|-
-||maintain specified distance|0|-
-|3|shouldn't destroy the seed|-9|more possibilities of seed destroy can happen when seeds passes through rotating sustem after seed passes through funnel
-||faster sowing|0|compared to design 2 in both the cases frequency of seed sowing is same |
-||shouldn't waste the seed|-16|seeds can be wasted when seeds are transferred from seed hopper to funnel| 
-||less cost|+5|no complected systems are used| 
-||maintain specified distance|-7|no proper mechanism to dispense the seed at perticular distance between the seed|
-|4|shouldn't destroy the seed|0|no seeds are destroyed since seeds are stored and transferred  in simple mechanism|
-||shouldn't waste the seed|-8|seeds can spill out/bounce(gravity system is used)  when they are transferred from rotating  system to funnel|
-||faster sowing|-6|since drill ground wheel is used more power is required to move the bot, movement of bot can be slow|
-||less cost|+10|simple systems are used |
-||maintain specified distance|-14|no seeds are destroyed since seeds are stored and transferred  in simple mechanism|
+|2|Shouldn't destroy the seed|0|-
+||Shouldn't waste the seed|0|-
+||Faster sowing|0|-
+||Less cost|0|-
+||Maintain specified distance|0|-
+|3|Shouldn't destroy the seed|-9|more possibilities of seed destroy can happen when seeds passes through rotating sustem after seed passes through funnel
+||Faster sowing|0|compared to design 2 in both the cases frequency of seed sowing is same |
+||Shouldn't waste the seed|-16|seeds can be wasted when seeds are transferred from seed hopper to funnel| 
+||Less cost|+5|no complected systems are used| 
+||Maintain specified distance|-7|no proper mechanism to dispense the seed at perticular distance between the seed|
+|4|Shouldn't destroy the seed|0|no seeds are destroyed since seeds are stored and transferred  in simple mechanism|
+||Shouldn't waste the seed|-8|seeds can spill out/bounce(gravity system is used)  when they are transferred from rotating  system to funnel|
+||Faster sowing|-6|since drill ground wheel is used more power is required to move the bot, movement of bot can be slow|
+||Less cost|+10|simple systems are used |
+||Maintain specified distance|-14|no seeds are destroyed since seeds are stored and transferred  in simple mechanism|
 
 
 
@@ -166,14 +166,15 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 ![](https://user-images.githubusercontent.com/46936327/52924920-d5dfe380-3354-11e9-964b-dc21ac368f48.png)
 
 ## SUB-SYSTEMS IDENTIFIED:
-* holding and movement system system (yellow)
-* seed storing system(blue)
-* seed transfer system(green)
-* sensing system(gray)
+
+* Holding and movement system system (yellow)
+* Seed storing system(blue)
+* Seed transfer system(green)
+* Sensing system(gray)
 
 # Interactions Between Subsystems:
 
-## 1. Holding and Movement System 
+## 1. Holding and Movement System:
 
 ||seed storing system|seed transfer system|sensing system|
 |-|-------------------|--------------------|--------------|
@@ -187,7 +188,7 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 * **holding and movement system system -->seed transfer system (Spatial arrangements):** holding and movement system system and seed transfer system are attached to each other in order to transfer the seed from seed transfer system to plough.
 * **(Material)**: seeds are transferred. 
 
-## 2.Seed storing system
+## 2.Seed Storing System:
 
 ||holding and movement system|seed transfer system|sensing system|
 |-|-------------------|--------------------|--------------|
@@ -202,9 +203,9 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 * **seed storing system-->seed transfer system(spatial arrangement)** between storing system and seed transfer system in order to separate single seed from heap of seed.
 * **seed storing system-->sensing system(spatial arrangement)** between storing system and sensing system in order to sense the presence or absence of seed.
 
-## 3.seed transfer system
+## 3.Seed Transfer System:
 
-||seed storing system|holding and movement system|sensing system|
+||Seed storing system|Holding and movement system|Sensing system|
 |-|-------------------|--------------------|--------------|
 |Material|0|1|0|
 |Data|0|0|0|
@@ -218,7 +219,7 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 
 ## 4.Sensing system
 
-||seed storing system|seed transfer system|holding and movement system|
+||Seed storing system|Seed transfer system|Holding and movement system|
 |-|-------------------|--------------------|--------------|
 |Material|0|0|0|
 |Data|0|0|0|
