@@ -163,8 +163,9 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 * seed transfer system(green)
 * sensing system(gray)
 
-# Interactions between subsystems
-## 1. holding and movement system system
+# Interactions Between Subsystems:
+
+## 1. Holding and Movement System 
 
 ||seed storing system|seed transfer system|sensing system|
 |-|-------------------|--------------------|--------------|
@@ -177,7 +178,7 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 * **holding and movement system system -->seed transfer system (Spatial arrangements):** holding and movement system system and seed transfer system are attached to each other in order to transfer the seed from seed transfer system to plough.
 * **(Material)**: seeds are transferred. 
 
-## 2.seed storing system
+## 2.Seed storing system
 
 ||holding and movement system system|seed transfer system|sensing system|
 |-|-------------------|--------------------|--------------|
@@ -199,11 +200,14 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 |Data|0|0|0|
 |Energy|0|0|0|
 |Spatial arrangements|0|1|0|
-### justification:
+
+### Justification:
+
 * **seed transfer system -->holding and movement system system (Spatial arrangements):** holding and movement system system and seed transfer system are attached to each other in order to transfer the seed from seed transfer system to plough.
 * **seed transfer system-->holding and movement system system(Material)**: seeds are transferred.
 
-## 4.sensing system
+## 4.Sensing system
+
 ||seed storing system|seed transfer system|holding and movement system system|
 |-|-------------------|--------------------|--------------|
 |Material|0|0|0|
@@ -211,7 +215,8 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 |Energy|0|0|0|
 |Spatial arrangements|1|0|0|
 
-### justification:
+### Justification:
+
 * **sensing system-->seed storing system(spatial arrangement)** between storing system and sensing system in order to sense the presence or absence of seed.
 
 
