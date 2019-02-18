@@ -1,5 +1,5 @@
 
-## Conceptual Designs:
+# CONCEPTIONAL DESIGNS:
 
 
 
@@ -7,51 +7,51 @@
 
 ![](https://user-images.githubusercontent.com/46917368/52804525-6941bc00-30aa-11e9-930d-848ad921fc56.PNG)
 
-Movement of machine by wheels
+> Movement of machine by wheels
 
-Adjustment of plough by rack and pinon method
+> Adjustment of plough by rack and pinon method
 
-Seed storage and seed picking by special design 
+> Seed storage and seed picking by special design 
 
-Soil leveling by a metal sheet    
+> Soil leveling by a metal sheet    
  
 # DESIGN 2:
 
 ![](https://user-images.githubusercontent.com/46917368/52802648-60e78200-30a6-11e9-8ebf-9fd77bfb87d8.PNG)
 
 
-movement of machine by track chain
+> movement of machine by track chain
 
-Adjustment of plough by links
+> Adjustment of plough by links
 
-Seed storage in bottle and seed picking by screw conveyor
+> Seed storage in bottle and seed picking by screw conveyor
 
-Soil leveling by a wodden sheet
+> Soil leveling by a wodden sheet
 
 # DESIGN 3:
 
 ![](https://user-images.githubusercontent.com/46917368/52804971-8925af80-30ab-11e9-8eca-e04536fdb965.PNG)
 
-Movement of machine by wheels 
+> Movement of machine by wheels 
 
-Adjustment of plough is fixed 
+> Adjustment of plough is fixed 
 
-Seed storage in seed hopper and seed picker by funnel system 
+> Seed storage in seed hopper and seed picker by funnel system 
 
-Seed leveling by a wodden sheet  
+> Seed leveling by a wodden sheet  
 
 # DESIGN 4:
 
 ![](https://user-images.githubusercontent.com/46917368/52802685-7197f800-30a6-11e9-97b8-7564b163e067.PNG)
 
 
-Movement of machine by seed drill ground wheel 
+> Movement of machine by seed drill ground wheel 
 
-Adjustment of plough is fixed 
+> Adjustment of plough is fixed 
 
-Seed storage in funnel and dispense by  pulley system
+> Seed storage in funnel and dispense by  pulley system
 
-Soil leveler is metal sheet 
+> Soil leveler is metal sheet 
 
 
 ## Identified and Prioritised Objectives:
