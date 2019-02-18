@@ -155,13 +155,13 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 
 ## CLUSTERING OF THE SYSTEMS:
 
-![](https://user-images.githubusercontent.com/46917368/52896199-60f09a80-31ea-11e9-94ab-f7a7e1769212.jpeg)
+![](https://user-images.githubusercontent.com/46936327/52924920-d5dfe380-3354-11e9-964b-dc21ac368f48.png)
 
 ## SUB-SYSTEMS IDENTIFIED:
-* holding and movement system system 
-* seed storing system
-* seed transfer system
-* sensing system
+* holding and movement system system (yellow)
+* seed storing system(blue)
+* seed transfer system(green)
+* sensing system(gray)
 
 # Interactions between subsystems
 ## 1. holding and movement system system
