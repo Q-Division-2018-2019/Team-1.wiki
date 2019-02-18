@@ -54,12 +54,16 @@
 > Soil leveler is metal sheet 
 
 
-## Identified and Prioritised Objectives:
+## IDENTIFIED AND PRIORITISED OBJECTIVES:
 
-* Shouldn't destroy the seed
-* Shouldn't waste the seed
-* Less cost
-* Faster sowing
+* Shouldn't destroy the seed.
+
+* Shouldn't waste the seed.
+
+* Less cost.
+
+* Faster sowing.
+
 * Maintain specified distance between seeds and 2 ridge
 
 
@@ -67,36 +71,36 @@
 
 |Objectives|Weightage|
 |----------|---------|
-|shouldn't destroy the seed|9|
-|shouldn't waste the seed|8|
-|less cost|5|
-|faster sowing|6|
-|maintain specified distance|7|
+|Shouldn't destroy the seed|9|
+|Shouldn't waste the seed|8|
+|Less cost|5|
+|Faster sowing|6|
+|Maintain specified distance|7|
 
 
 ## PUGH Chart:
 
 |Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 |----------|---------|--------|--------|--------|--------|
-|shouldn't destroy the seed|9|0|datum|-|0|
-|shouldn't waste the seed|8|0|datum|--|-|
-|faster sowing|6|++|datum|0|-|
-|less cost|5|+|datum|+|++|
-|maintain specified distance|7|+|datum|-|--|
+|Shouldn't destroy the seed|9|0|datum|-|0|
+|Shouldn't waste the seed|8|0|datum|--|-|
+|Faster sowing|6|++|datum|0|-|
+|Less cost|5|+|datum|+|++|
+|Maintain specified distance|7|+|datum|-|--|
 |+score||24|0|5|17|
 |-score||0|0|32|28|
-|total||24|0|-27|-11|
+|Total||24|0|-27|-11|
 
 
 ## Justification:
 
 |Design No.|Objective|Score given|Justification|
 |----------|---------|-----------|-------------|
-|1|shouldn't destroy the seed|0|in both the cases seed is not destroyed because no crushing mechanism is attatched|
-||shouldn't waste the seed|0|since in both the designs dispensing of seed is done in closed system, therefore no wastage of seeds| 
-||faster sowing|+12|since wheel is best for black soil than chain system, movement of bot is speed |
-||less cost|+5|both Track chain and water bag cost more than wheel and plastic tub|
-||maintain specified distance|+7|it exactly maintains proper distance between two seed and between two ridges(see subsystem 1)|
+|1|Shouldn't destroy the seed|0|in both the cases seed is not destroyed because no crushing mechanism is attatched|
+||Shouldn't waste the seed|0|since in both the designs dispensing of seed is done in closed system, therefore no wastage of seeds| 
+||Faster sowing|+12|since wheel is best for black soil than chain system, movement of bot is speed |
+||Less cost|+5|both Track chain and water bag cost more than wheel and plastic tub|
+||Maintain specified distance|+7|it exactly maintains proper distance between two seed and between two ridges(see subsystem 1)|
 |2|shouldn't destroy the seed|0|-
 ||shouldn't waste the seed|0|-
 ||faster sowing|0|-
