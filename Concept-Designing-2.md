@@ -56,11 +56,11 @@
 
 ## Identified and Prioritised Objectives:
 
-* shouldn't destroy the seed
-* shouldn't waste the seed
-* less cost
-* faster sowing
-* maintain specified distance between seeds and 2 ridge
+* Shouldn't destroy the seed
+* Shouldn't waste the seed
+* Less cost
+* Faster sowing
+* Maintain specified distance between seeds and 2 ridge
 
 
 ## Weightage For The Objectives:
@@ -118,11 +118,15 @@
 
 ## SELECTION OF DESIGN:
 
+
 According to the PUGH chart, DESIGN 1 scores the highest and is the best among the 4 Designs. So, DESIGN 1 is selected .
+
 
 ![](https://user-images.githubusercontent.com/46917368/52804525-6941bc00-30aa-11e9-930d-848ad921fc56.PNG)
 
+
 ## FUNCTION TREE:
+
 
 ![](https://user-images.githubusercontent.com/46936327/52912883-ca050a80-32dd-11e9-9f59-451095c4087b.png)
 
