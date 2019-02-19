@@ -179,7 +179,7 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 
 ## 1. Holding and Movement System:
 
-||seed storing system|seed transfer system|sensing system|Platform|Movement of boats|
+||seed storing system|seed transfer system|sensing system|Platform|Movement of bot|
 |-|-------------------|--------------------|--------------|---------|---------------|
 |Material|0|1|0|
 |Data|0|0|0|
@@ -193,7 +193,7 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 
 ## 2.Seed Storing System:
 
-||holding and movement system|seed transfer system|sensing system|Platfrom|Movement of boats|
+||holding and movement system|seed transfer system|sensing system|Platfrom|Movement of bot|
 |-|-------------------|--------------------|--------------|----------------|----------------|
 |Material|0|1|0|
 |Data|0|0|0|
@@ -208,7 +208,7 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 
 ## 3.Seed Transfer System:
 
-||Seed storing system|Holding and movement system|Sensing system|Platfrom|Movement of boat|
+||Seed storing system|Holding and movement system|Sensing system|Platfrom|Movement of bot|
 |-|-------------------|--------------------|--------------|---------------|----------------|
 |Material|0|1|0|
 |Data|0|0|0|
