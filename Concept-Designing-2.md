@@ -234,6 +234,12 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 
 * **sensing system-->seed storing system(spatial arrangement)** between storing system and sensing system in order to sense the presence or absence of seed.
 
+## 5.Platform
+||Seed storing system|Seed transfer system|Holding and movement system|Platform|Movement of bot|Energy storing|Controlling of bot|
+|-|------------------|---------------------|----------------------------|------|----------------|----------------|---------|
+|Material|
+|Data|
+|Energy|
+|spatial arrangements|
 
-
-
+### Justification:
