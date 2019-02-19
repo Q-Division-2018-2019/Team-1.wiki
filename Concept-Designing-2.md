@@ -167,10 +167,13 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 
 ## SUB-SYSTEMS IDENTIFIED:
 
-* Holding and movement system system (yellow)
-* Seed storing system(blue)
-* Seed transfer system(green)
-* Sensing system(gray)
+* Holding and movement system system 
+* Seed storing system
+* Seed transfer system
+* Sensing system
+* Platform 
+* Movement of boats 
+
 
 # Interactions Between Subsystems:
 
