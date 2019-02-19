@@ -173,14 +173,15 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 * Sensing system
 * Platform 
 * Movement of boats 
-
+* Energy storing
+* controlling of bot 
 
 # Interactions Between Subsystems:
 
 ## 1. Holding and Movement System:
 
-||seed storing system|seed transfer system|sensing system|Platform|Movement of bot|
-|-|-------------------|--------------------|--------------|---------|---------------|
+||seed storing system|seed transfer system|sensing system|Platform|Movement of bot|Energy storing|Controlling of bot|
+|-|-------------------|--------------------|--------------|---------|---------------|--------------|------------------|
 |Material|0|1|0|
 |Data|0|0|0|
 |Energy|0|0|0|
@@ -193,8 +194,8 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 
 ## 2.Seed Storing System:
 
-||holding and movement system|seed transfer system|sensing system|Platfrom|Movement of bot|
-|-|-------------------|--------------------|--------------|----------------|----------------|
+||holding and movement system|seed transfer system|sensing system|Platfrom|Movement of bot|Energy storing|Controlling of bot|
+|-|-------------------|--------------------|--------------|----------------|----------------|--------------|-------------|
 |Material|0|1|0|
 |Data|0|0|0|
 |Energy|0|0|0|
@@ -208,8 +209,8 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 
 ## 3.Seed Transfer System:
 
-||Seed storing system|Holding and movement system|Sensing system|Platfrom|Movement of bot|
-|-|-------------------|--------------------|--------------|---------------|----------------|
+||Seed storing system|Holding and movement system|Sensing system|Platfrom|Movement of bot|Energy storing|controlling of bot|
+|-|-------------------|--------------------|--------------|---------------|----------------|--------------|--------------|
 |Material|0|1|0|
 |Data|0|0|0|
 |Energy|0|0|0|
@@ -222,8 +223,8 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 
 ## 4.Sensing system
 
-||Seed storing system|Seed transfer system|Holding and movement system|Platfrom|Movement of boat|
-|-|-------------------|--------------------|--------------|-----------------|---------------------|
+||Seed storing system|Seed transfer system|Holding and movement system|Platfrom|Movement of boat|Energy storing|Controlling of bot|
+|-|-------------------|--------------------|--------------|-----------------|---------------------|------------|----------|
 |Material|0|0|0|
 |Data|0|0|0|
 |Energy|0|0|0|
