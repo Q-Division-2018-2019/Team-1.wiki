@@ -172,9 +172,9 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 * Seed transfer system
 * Sensing system
 * Platform 
-* Movement of boats 
-* Energy storing
-* controlling of bot 
+* Movement of bot
+* Energy storing system
+* controlling system
 
 # Interactions Between Subsystems:
 
