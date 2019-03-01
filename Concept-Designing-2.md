@@ -235,7 +235,7 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 * **sensing system-->seed storing system(spatial arrangement)** between storing system and sensing system in order to sense the presence or absence of seed.
 
 ## 5.Platform
-||Seed storing system|Seed transfer system|Holding and movement system|Platform|Movement of bot|Energy storing|Controlling of bot|
+||Seed storing system|Seed transfer system|Holding and movement system|Sensing system|Movement of bot|Energy storing|Controlling of bot|
 |-|------------------|---------------------|----------------------------|------|----------------|----------------|---------|
 |Material|
 |Data|
@@ -250,7 +250,7 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 
 
 ## 6.Movement of bot
-||Seed storing system|Seed transfer system|Holding and movement system|Platform|Movement of bot|Energy storing|Controlling of bot|
+||Seed storing system|Seed transfer system|Holding and movement system|Platform|Sensing system|Energy storing|Controlling of bot|
 |-|------------------|---------------------|---------------------------|--------|---------------|--------------|-------|
 |Material|
 |Data|
@@ -264,7 +264,7 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 
 ## 7.Energy storing
 
-||Seed storing system|Seed transfer system|Holding and movement system|Platform|Movement of bot|Energy storing|Controlling of bot|
+||Seed storing system|Seed transfer system|Holding and movement system|Platform|Movement of bot|Sensing system|Controlling of bot|
 |-|-----------------|--------------------|------------------------|-----------|--------------|--------------|----------|
 |Material|
 |Data|
@@ -278,7 +278,7 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 
 
 ## 8.Controlling of bot
-|-|Seed storing system|Seed transfer system|Holding and movement system|Platform|Movement of Bot|Energy storing|Controlling of bot|
+|-|Seed storing system|Seed transfer system|Holding and movement system|Platform|Movement of Bot|Energy storing|Sensing system|
 |-|-----------------|---------------------|----------------------------|------|-----------------|-----------|-----------|
 |Material|
 |Data|
