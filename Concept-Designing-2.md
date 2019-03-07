@@ -196,10 +196,10 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 
 ||holding and movement system|seed transfer system|sensing system|Platfrom|Movement of bot|Energy storing|Controlling of bot|
 |-|-------------------|--------------------|--------------|----------------|----------------|--------------|-------------|
-|Material|0|1|0|
-|Data|0|0|0|
-|Energy|0|0|0|
-|Spatial arrangements|0|1|1|
+|Material|0|1|0|0|0|0|0|
+|Data|0|0|0|0|0|0|0|
+|Energy|0|0|0|0|0|0|0|
+|Spatial arrangements|0|1|1|1|0|0|0|
 
 ### Justifications:
 
