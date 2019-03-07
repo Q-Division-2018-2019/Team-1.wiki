@@ -225,10 +225,10 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 
 ||Seed storing system|Seed transfer system|Holding and movement system|Platfrom|Movement of boat|Energy storing|Controlling of bot|
 |-|-------------------|--------------------|--------------|-----------------|---------------------|------------|----------|
-|Material|0|0|0|
-|Data|0|0|0|
-|Energy|0|0|0|
-|Spatial arrangements|1|0|0|
+|Material|0|0|0|0|0|0|0|
+|Data|0|0|0|0|0|1|1|
+|Energy|0|0|0|0|0|1|0|
+|Spatial arrangements|1|0|0|1|0|0|0|
 
 ### Justification:
 
