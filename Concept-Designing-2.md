@@ -206,7 +206,7 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 * **seed storing system-->seed transfer system(material):** transfer of seeds from storing compartment to transfer system.
 * **seed storing system-->seed transfer system(spatial arrangement)** between storing system and seed transfer system in order to separate single seed from heap of seed.
 * **seed storing system-->sensing system(spatial arrangement)** between storing system and sensing system in order to sense the presence or absence of seed.
-* **seed storing system---> Platform(spatial arrangement)between the platfoem and seed storing system there is spatial arrangement to balance the system
+* **seed storing system---> Platform(spatial arrangement)** between the platfoem and seed storing system there is spatial arrangement to balance the system
 ## 3.Seed Transfer System:
 
 ||Seed storing system|Holding and movement system|Sensing system|Platfrom|Movement of bot|Energy storing|controlling of bot|
