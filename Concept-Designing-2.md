@@ -260,9 +260,9 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 
 ### Justification:
 
-
-
-
+* **Movement of bot------->Holding and movement system(spatial arrangements):** There is special arrangement between the movement of bot and movement system 
+* **Movement of bot------->Platform(spatial arrangements):** spatial arrangements between the wheels and platform 
+* **Movement of bot------->Energy storing(Energy):** the electrical energy is transferde to DC motores and wheels are made to rotate
 ## 7.Energy storing
 
 ||Seed storing system|Seed transfer system|Holding and movement system|Platform|Movement of bot|Sensing system|Controlling of bot|
