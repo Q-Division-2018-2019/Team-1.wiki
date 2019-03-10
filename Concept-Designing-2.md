@@ -273,11 +273,9 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 |Spatial arrangement|0|0|0|0|0|0|0|
 ### justification
 
-
-
-
-
-
+* **Energy storing------>Seed transfer system(Energy):** The electrical energy transferde to rotate the seed transfer system to pick up the seeds
+* **Energy storing------->Holding and movement system(Energy):** transfer of enrgy between the holding system and movement system
+* **Energy storing------->Movement of bot(Energy):** the transfer of energy between movement system like for rotation of wheels 
 ## 8.Controlling of bot
 |-|Seed storing system|Seed transfer system|Holding and movement system|Platform|Movement of Bot|Energy storing|Sensing system|
 |-|-----------------|---------------------|----------------------------|------|-----------------|-----------|-----------|
