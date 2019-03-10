@@ -286,6 +286,6 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 
 ### Justification
 
-
+* **Controlling of bot------->Movement of Bot(Data):** transfer of data movement of bot and controlling of bot like  controleing movemnts of wheels  
 
 
