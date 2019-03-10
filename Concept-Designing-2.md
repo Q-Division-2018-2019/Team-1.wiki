@@ -242,14 +242,13 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 |Material|0|0|0|0|0|0|0|
 |Data|0|0|0|0|0|0|0|
 |Energy|0|0|0|0|0|0|0|
-|spatial arrangements|1|1|1|0|1|0|0|
+|spatial arrangements|1|1|1|0|0|0|0|
 
 ### Justification:
 
-
-
-
-
+* **Platform------> Seed storing system (spatial arrangements):** to the platform and seed storing system are connected to balance the system
+* **Platform------>Seed transfer system(spatial arrangements):** platform and seed transfer system are connected to balance the system 
+* **Platform------>Holding and movement system(spatial arrangements):** Arrangements of wheels to the platform in the movement system 
 
 ## 6.Movement of bot
 ||Seed storing system|Seed transfer system|Holding and movement system|Platform|Sensing system|Energy storing|Controlling of bot|
