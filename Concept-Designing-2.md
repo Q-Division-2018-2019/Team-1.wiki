@@ -226,13 +226,15 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 ||Seed storing system|Seed transfer system|Holding and movement system|Platfrom|Movement of boat|Energy storing|Controlling of bot|
 |-|-------------------|--------------------|--------------|-----------------|---------------------|------------|----------|
 |Material|0|0|0|0|0|0|0|
-|Data|0|0|0|0|0|1|1|
+|Data|0|0|0|0|0|0|1|
 |Energy|0|0|0|0|0|1|0|
-|Spatial arrangements|1|0|0|1|0|0|0|
+|Spatial arrangements|1|0|0|0|0|0|0|
 
 ### Justification:
 
-* **sensing system-->seed storing system(spatial arrangement)** between storing system and sensing system in order to sense the presence or absence of seed.
+* **sensing system-->seed storing system(spatial arrangement):** between storing system and sensing system in order to sense the presence or absence of seed.
+* **Sensing system------>(Energy storing):** The small amount of energy is transferde to the sensing system
+* **Sensing system------>Controlling of bot(Data):** the Data is transferde between the sensing system and controlling of bot like movements are sense between the systems
 
 ## 5.Platform
 ||Seed storing system|Seed transfer system|Holding and movement system|Sensing system|Movement of bot|Energy storing|Controlling of bot|
