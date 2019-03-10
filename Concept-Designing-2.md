@@ -167,7 +167,7 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 
 ## SUB-SYSTEMS IDENTIFIED:
 
-* Holding and movement system system 
+* Holding and movement system 
 * Seed storing system
 * Seed transfer system
 * Sensing system
