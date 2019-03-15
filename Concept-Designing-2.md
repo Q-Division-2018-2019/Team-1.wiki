@@ -168,24 +168,21 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 ## SUB-SYSTEMS IDENTIFIED:
 
 * Holding and movement system 
-* Seed storing system
+* Seed storing and sensing system
 * Seed transfer system
-* Sensing system
-* Platform 
-* Movement of bot
-* Energy storing system
+* Platform,Energy storing and Movement of bot
 * controlling system
 
 # Interactions Between Subsystems:
 
 ## 1. Holding and Movement System:
 
-||seed storing system|seed transfer system|sensing system|Platform|Movement of bot|Energy storing|Controlling of bot|
-|-|-------------------|--------------------|--------------|---------|---------------|--------------|------------------|
-|Material|0|1|0|0|0|0|0|
-|Data|0|0|0|0|0|0|0|0|0|
-|Energy|0|0|0|0|0|0|0|0|
-|Spatial arrangements|0|1|0|1|0|0|0|
+||seed storing and sensing system|seed transfer system|Platform,Energy storing and Movement of bot|Controlling of bot|
+|-|------------------------------|--------------------|--------------------------------------------|-------------------|
+|Material|0|1|0|0|
+|Data|0|0|0|0|
+|Energy|0|0|0|0|
+|Spatial arrangements|0|1|1|0|
 
 ### Justifications:
 
