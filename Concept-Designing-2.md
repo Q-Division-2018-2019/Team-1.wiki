@@ -189,14 +189,14 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 * **holding and movement system system -->seed transfer system (Spatial arrangements):** holding and movement system system and seed transfer system are attached to each other in order to transfer the seed from seed transfer system to plough.
 * **(Material)**: seeds are transferred. 
 * **holding and movement system system----->Platform(Spatial arrangements):** spatial arrangement between the platform and movement system like arrangements of wheels 
-## 2.Seed Storing System:
+## 2.Seed Storing System and sensing system:
 
-||holding and movement system|seed transfer system|sensing system|Platfrom|Movement of bot|Energy storing|Controlling of bot|
-|-|-------------------|--------------------|--------------|----------------|----------------|--------------|-------------|
-|Material|0|1|0|0|0|0|0|
-|Data|0|0|0|0|0|0|0|
-|Energy|0|0|0|0|0|0|0|
-|Spatial arrangements|0|1|1|1|0|0|0|
+||holding and movement system|seed transfer system|Platfrom,Energy storing and movement of bot|Controlling of bot|
+|-|---------------------------|--------------------|-------------------------------------------|------------------|
+|Material|0|1|0|0|
+|Data|0|0|0|0|
+|Energy|0|0|0|0|
+|Spatial arrangements|0|1|1|0|
 
 ### Justifications:
 
