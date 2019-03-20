@@ -218,28 +218,15 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 * **seed transfer system -->holding and movement system system (Spatial arrangements):** holding and movement system system and seed transfer system are attached to each other in order to transfer the seed from seed transfer system to plough.
 * **seed transfer system-->holding and movement system system(Material)**: seeds are transferred.
 * **Seed Transfer System------->Platfrom(Spatial arrangements):** seed transfer system is connected to platform to balance the system
-## 4.Sensing system
 
-||Seed storing system|Seed transfer system|Holding and movement system|Platfrom|Movement of boat|Energy storing|Controlling of bot|
-|-|-------------------|--------------------|--------------|-----------------|---------------------|------------|----------|
-|Material|0|0|0|0|0|0|0|
-|Data|0|0|0|0|0|0|1|
-|Energy|0|0|0|0|0|1|0|
-|Spatial arrangements|1|0|0|0|0|0|0|
 
-### Justification:
-
-* **sensing system-->seed storing system(spatial arrangement):** between storing system and sensing system in order to sense the presence or absence of seed.
-* **Sensing system------>(Energy storing):** The small amount of energy is transferde to the sensing system
-* **Sensing system------>Controlling of bot(Data):** the Data is transferde between the sensing system and controlling of bot like movements are sense between the systems
-
-## 5.Platform
-||Seed storing system|Seed transfer system|Holding and movement system|Sensing system|Movement of bot|Energy storing|Controlling of bot|
-|-|------------------|---------------------|----------------------------|------|----------------|----------------|---------|
-|Material|0|0|0|0|0|0|0|
-|Data|0|0|0|0|0|0|0|
-|Energy|0|0|0|0|0|0|0|
-|spatial arrangements|1|1|1|0|0|0|0|
+## 4.Platform,Energy storing,Movement of bot
+||Seed storing system,sensing system|Seed transfer system|Holding and movement system|Controlling of bot|
+|-|----------------------------------|---------------------|----------------------------|----------------|
+|Material|0|0|0|0|
+|Data|0|0|0|0|
+|Energy|1|0|0|0|
+|spatial arrangements|1|1|1|0|
 
 ### Justification:
 
@@ -247,33 +234,18 @@ According to the PUGH chart, DESIGN 1 scores the highest and is the best among t
 * **Platform------>Seed transfer system(spatial arrangements):** platform and seed transfer system are connected to balance the system 
 * **Platform------>Holding and movement system(spatial arrangements):** Arrangements of wheels to the platform in the movement system 
 
-## 6.Movement of bot
-||Seed storing system|Seed transfer system|Holding and movement system|Platform|Sensing system|Energy storing|Controlling of bot|
-|-|------------------|---------------------|---------------------------|--------|---------------|--------------|-------|
-|Material|0|0|0|0|0|0|0|
-|Data|0|0|0|0|0|0|0|1|
-|Energy|0|0|0|0|0|1|0|
-|spatial arrangements|0|0|1|1|0|0|0|
+* **Energy storing------>Seed transfer system(Energy):** The electrical energy transferde to rotate the seed transfer system to pick up the seeds
 
-### Justification:
+* **Energy storing------->Movement of bot(Energy):** the transfer of energy between movement system like for rotation of wheels 
+
 
 * **Movement of bot------->Holding and movement system(spatial arrangements):** There is special arrangement between the movement of bot and movement system 
 * **Movement of bot------->Platform(spatial arrangements):** spatial arrangements between the wheels and platform 
 * **Movement of bot------->Energy storing(Energy):** the electrical energy is transferde to DC motores and wheels are made to rotate
-## 7.Energy storing
 
-||Seed storing system|Seed transfer system|Holding and movement system|Platform|Movement of bot|Sensing system|Controlling of bot|
-|-|-----------------|--------------------|------------------------|-----------|--------------|--------------|----------|
-|Material|0|0|0|0|0|0|0|
-|Data|0|0|0|0|0|0|0|
-|Energy|0|1|1|0|1|0|
-|Spatial arrangement|0|0|0|0|0|0|0|
-### justification
 
-* **Energy storing------>Seed transfer system(Energy):** The electrical energy transferde to rotate the seed transfer system to pick up the seeds
-* **Energy storing------->Holding and movement system(Energy):** transfer of enrgy between the holding system and movement system
-* **Energy storing------->Movement of bot(Energy):** the transfer of energy between movement system like for rotation of wheels 
-## 8.Controlling of bot
+
+## 5.Controlling of bot
 |-|Seed storing system|Seed transfer system|Holding and movement system|Platform|Movement of Bot|Energy storing|Sensing system|
 |-|-----------------|---------------------|----------------------------|------|-----------------|-----------|-----------|
 |Material|0|0|0|0|0|0|0|
