@@ -24,3 +24,4 @@ In other words, you don't have to reinvent the wheel to ensure equipment perform
 |4|toggle switch|power for pump regulation|https://youtu.be/uNIPx_bJ8VY|
 |5|micro controller|A Microcontroller is a IC chip that executes programs for controlling other devices or machines|https://youtu.be/oGrLSZX2za4|
 |6|chain drive|transmits mechanical power|https://youtu.be/7qlxoASTTBw|
+![](![CONTR](https://user-images.githubusercontent.com/46936347/54658164-1ff1eb80-4af2-11e9-89a8-fee0d01e95b8.png))
