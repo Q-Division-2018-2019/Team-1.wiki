@@ -7,3 +7,7 @@
 ### FLOW CHART
 ![](https://user-images.githubusercontent.com/46936327/57197617-21368500-6f87-11e9-8dde-2455b7b5cd8f.png)
 
+
+
+### ![](https://user-images.githubusercontent.com/46936327/57197781-18df4980-6f89-11e9-988e-ad55a25b00d8.png)
+
