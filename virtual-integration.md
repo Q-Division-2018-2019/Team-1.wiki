@@ -9,5 +9,11 @@
 
 
 
-### ![](https://user-images.githubusercontent.com/46936327/57197781-18df4980-6f89-11e9-988e-ad55a25b00d8.png)
+### CIRCUIT 
+![](https://user-images.githubusercontent.com/46936327/57197781-18df4980-6f89-11e9-988e-ad55a25b00d8.png)
+
+
+
+### BILL OF MATERIAL
+![](https://user-images.githubusercontent.com/46936327/57197606-0cf28800-6f87-11e9-95ed-5a853a11d1ce.png)
 
